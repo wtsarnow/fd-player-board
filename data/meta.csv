@@ -1,14 +1,14 @@
 key,value
-title,"Week 13 Sunday Main PRE-LOCK Board (LIVE FD #137125, pull Sun 11:45 AM ET) • DEN@PIT, Thanksgiving trio, GB@LAR GRADED"
+title,"Week 13 Sunday Late PRE-LOCK Board (LIVE FD #137125, pull Sun 11:45 AM ET) • 4pm inactives zeroed • DEN@PIT, Thanksgiving trio, GB@LAR GRADED"
 active_week,13
 slate_id,WK13-SUNMAIN-137125
-contest_name,"Week 13 Sunday Main Classic Board PRE-LOCK (Featured Optimal OPT-WK13-MAIN-1: 184.66 v9 pts • $59,900 • LIVE FD Classic #137125 salaries, Sun Nov 29 11:45 AM ET)"
+contest_name,"Week 13 Sunday Main Classic Board LATE PRE-LOCK (Featured Optimal OPT-WK13-MAIN-1: 184.66 v9 pts • $59,900 • LIVE FD Classic #137125 salaries, Sun Nov 29 11:45 AM ET)"
 lock_time,Thanksgiving CHI@DET / PHI@DAL / KC@BUF Final Thu Nov 26 • DEN@PIT Fri Nov 27 3:00 PM ET • Sun Main 1:00 PM ET Nov 29 • SNF LV@CLE 8:20 PM ET • MNF CAR@TB Mon Nov 30 8:15 PM ET
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Nov 29, 2026 12:28 PM ET (Build 20261129-122808 • Sunday Main PRE-LOCK for 1:00 PM ET games: fd-manager lock baseline 11:44 AM ET + live Classic #137125 pull Sun Nov 29 11:45 AM ET; OPT-WK13-MAIN-1 184.66 pts $59,900 pure max-points PuLP ILP; fd-manager stack-constrained OPT-1 181.9 / $59,900 (reference only); Classic O/IR/D zeroed: O Brock Purdy (SF QB), Tee Higgins (CIN WR), Parker Washington (JAX WR), Justin Herbert (LAC QB), Bhayshul Tuten (JAX RB), A.J. Brown (NE WR), Carson Beck (ARI QB), Jack Strand (ATL QB), Carson Wentz (MIN QB), Max Brosmer (MIN QB), Drake Maye (NE QB), Zach Wilson (NO QB), Omar Cooper Jr. (NYJ WR), Jordan Addison (MIN WR), Kayshon Boutte (HOU WR), Jahan Dotson (ATL WR), Jordan Watkins (SF WR), Seth McGowan (IND RB), Juwan Johnson (NO TE), Zachariah Branch (ATL WR), Keaton Mitchell (LAC RB), Theo Johnson (NYG TE), Elijah Sarratt (BAL WR), Jared Wayne (MIA WR), Will Mallory (IND TE), Adam Randall (BAL RB), Brevin Jordan (HOU TE), Jelani Woods (NYJ TE); D ; 60 IR; 17 Q kept live; 4:05/4:25 PM game rows remain unlocked for the later pre-lock; DEN@PIT/Thanksgiving/GB@LAR rows and historic/accuracy CSVs untouched)"
-build_id,20261129-122808
+generated_at,"Sun Nov 29, 2026 3:37 PM ET (Build 20261129-153743 • Sunday late 4:05/4:25 PM ET PRE-LOCK: official team-site inactives zeroed on NE@LAC / WAS@ARI / SEA@SF; Main OPT-WK13-MAIN-1 184.66 pts $59,900 pure max-points PuLP ILP; late-only OPT-WK13-LATE-1 145.64; 1pm/other rows and historic/accuracy CSVs untouched)"
+build_id,20261129-153743
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -48,15 +48,15 @@ wk10_all_games_optimal_pts,176.70
 wk10_salary_source,LIVE FD Classic #136184 (11 Sun games)
 wk10_player_count,770
 wk10_game_count,15
-pregame_snapshot_build,20261129-122808
-pregame_snapshot_provenance,Sun Nov 29 pre-Main lock build 20261129-122808: 1:00 PM ET games our_proj/fd_proj locked before kickoff; 4:05/4:25 PM games unlocked until their pre-lock; earlier windows unchanged.
+pregame_snapshot_build,20261129-153743
+pregame_snapshot_provenance,Sun Nov 29 late lock build 20261129-153743: NE@LAC WAS@ARI SEA@SF our_proj/fd_proj locked before kickoff; 1pm games locked at 20261129-122808; SNF/MNF unlocked.
 model_limitations,"Sunday Main PRE-LOCK uses LIVE FD Classic #137125 salaries (Sun Nov 29 11:45 AM ET). Board featured OPT-WK13-MAIN-1 is the pure max-points PuLP ILP 184.66 pts $59,900; fd-manager stack-constrained OPT-1 181.9 / $59,900 (reference only) applies QB-receiver stacking and team caps not applied to the board headline. SNF LV@CLE and MNF CAR@TB remain ESTIMATED Tuesday-seed. fd_proj is FPPG or synthetic proxy, not a FanDuel vendor forecast."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 13 Sunday Main PRE-LOCK; OPT-WK13-MAIN-1 184.66/$59,900 on LIVE #137125 (pull Sun Nov 29 11:45 AM ET); official inactives zeroed"
+headline_status,"Week 13 Sunday LATE PRE-LOCK; OPT-WK13-MAIN-1 184.66/$59,900; official 4pm inactives zeroed"
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -401,3 +401,7 @@ wk13_denpit_beat_fd_pct,46.4%
 wk13_denpit_n,28
 wk13_denpit_n_excluded,27
 wk13_sunlock_inactives,"Classic #137125 O: Brock Purdy (SF QB), Tee Higgins (CIN WR), Parker Washington (JAX WR), Justin Herbert (LAC QB), Bhayshul Tuten (JAX RB), A.J. Brown (NE WR), Carson Beck (ARI QB), Jack Strand (ATL QB), Carson Wentz (MIN QB), Max Brosmer (MIN QB), Drake Maye (NE QB), Zach Wilson (NO QB), Omar Cooper Jr. (NYJ WR), Jordan Addison (MIN WR), Kayshon Boutte (HOU WR), Jahan Dotson (ATL WR), Jordan Watkins (SF WR), Seth McGowan (IND RB), Juwan Johnson (NO TE), Zachariah Branch (ATL WR), Keaton Mitchell (LAC RB), Theo Johnson (NYG TE), Elijah Sarratt (BAL WR), Jared Wayne (MIA WR), Will Mallory (IND TE), Adam Randall (BAL RB), Brevin Jordan (HOU TE), Jelani Woods (NYJ TE); D: ; 60 IR"
+wk13_late_optimal_id,OPT-WK13-LATE-1
+wk13_late_optimal_pts,145.64
+wk13_late_optimal_salary,60000
+wk13_late_lock_inactives,"Official team-site inactives (patriots.com 2:36 PM, commanders.com 2:54 PM, seahawks.com 11:55 AM, azcardinals.com 12:56 PM ET). Zeroed: Drake Maye (QB NE); Brenen Thompson (WR LAC); Justin Herbert (QB LAC); Keaton Mitchell (RB LAC); Jalen Milroe (QB SEA); Emanuel Wilson (RB SEA); Brock Purdy (QB SF); Jordan Watkins (WR SF); Athan Kaliakmanis (QB WAS); Robert Henry Jr. (RB WAS); Joey Aguilar (QB ARI); Carson Beck (QB ARI). Not on board: Carlton Davis (NE); Marcus Bryant (NE); Dametrious Crownover (NE); Walter Rouse (NE); Joshua Farmer (NE); Tarheeb Still (LAC); Daiyan Henley (LAC); Akheem Mesidor (LAC); Isas Waxter (LAC); Quenton Nelson (SEA); Abraham Lucas (SEA); Jarran Reed (SEA); Chase Lundt (SEA); Ephesians Prysock (SF); Khalid Kareem (SF); Enrique Cruz Jr. (SF); Amik Robertson (WAS); Ricky Barber (WAS); Tanoa Togiai (WAS); Starling Thomas V (ARI); Kingsley Eguakun (ARI); Jon Gaines II (ARI); Andrew Billings (ARI)"

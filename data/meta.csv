@@ -7,8 +7,8 @@ lock_time,Thanksgiving CHI@DET / PHI@DAL / KC@BUF Final Thu Nov 26 • DEN@PIT F
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Nov 29, 2026 8:06 PM ET (Build 20261129-200617 • Post-Sunday-Late grade: NE 35-10 LAC, WSH 27-17 ARI, SEA 17-20 SF; ESPN 401873093/092/091 via fdscore.py; 68 boxed / 94 no-box-line excluded; pregame rows copied exactly; SNF LV@CLE seed/lock rows preserved, ungraded; historic append only)"
-build_id,20261129-200617
+generated_at,"Sun Nov 29, 2026 11:56 PM ET (Build 20261129-235607 • Post-SNF grade: LV 16-13 CLE; ESPN 401873086 via fdscore.py; 27 boxed / 23 no-box-line excluded; pregame rows copied exactly; MNF CAR@TB seed rows preserved, ungraded; historic append only)"
+build_id,20261129-235607
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 13 Sunday Main FULLY GRADED: OPT-WK13-MAIN-1 85.04 actual vs 184.66 proj (hindsight 235.64); full-Main MAE ours 3.973 vs FD 4.124; SNF LV@CLE next
+headline_status,Week 13 SNF GRADED: OPT-WK13-SNF-1 78.16 actual vs 112.41 proj (hindsight 94.66); SNF MAE ours 3.610 vs FD 2.976; MNF CAR@TB next
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -343,10 +343,10 @@ wk13_gblar_n_graded,22
 wk13_gblar_n_excluded,30
 wk13_gblar_final,"GB@LAR FINAL LAR 26, GB 13 (ESPN 401873079); graded from Tuesday Week 13 seed snapshot 20261124-092934; ESTIMATED Classic salaries; no live FanDuel Week 13 slate or live-salary pre-lock published before kickoff; CALCULATED ESPN-box actuals; fd_proj is historical FPPG / synthetic proxy, not a FanDuel vendor forecast"
 wk13_gblar_no_box_line_policy,"30 seed players with no ESPN box line excluded, NOT zeroed. Excluded: Pierre Strong Jr. (RB GB, ACTIVE), Tutu Atwell (WR LAR, ACTIVE), CJ Daniels (WR LAR, ACTIVE), Jonnu Smith (TE GB, ACTIVE), Mark Redman (TE GB, ACTIVE), Brennan Presley (WR LAR, ACTIVE), Jordan Waters (RB LAR, ACTIVE), Alex Bachman (WR LAR, ACTIVE), Max Klare (TE LAR, ACTIVE), Dan Villari (TE LAR, ACTIVE), Coleman Owen (WR GB, ACTIVE), Matt Orzech (TE GB, ACTIVE), Isaiah Neyor (WR GB, ACTIVE), John Saunders Jr. (WR GB, ACTIVE), Quincy Skinner Jr. (WR GB, ACTIVE), Drake Dabney (TE GB, ACTIVE), Puka Nacua (WR LAR, IR), Josh Jacobs (RB GB, O), Tyrod Taylor (QB GB, ACTIVE), Cam Miller (QB GB, ACTIVE), Stetson Bennett IV (QB LAR, ACTIVE), Ty Simpson (QB LAR, ACTIVE), Matthew Caldwell (QB LAR, IR), Terrance Ferguson (TE LAR, IR), Jordan Whittington (WR LAR, IR), Thomas Yassmin (TE GB, IR), Josh Whyle (TE GB, IR), Jayden Reed (WR GB, IR), Dean Connors (RB LAR, IR), Davante Adams (WR LAR, IR)"
-wk13_todate_our_mae,4.156
-wk13_todate_fd_mae,4.392
-wk13_todate_beat_fd_pct,55.8%
-wk13_todate_n_graded,337
+wk13_todate_our_mae,4.115
+wk13_todate_fd_mae,4.287
+wk13_todate_beat_fd_pct,54.9%
+wk13_todate_n_graded,364
 wk13_thu_salary_source,"LIVE FD Classic #137123 (153 players, Thu Nov 26 9:11 AM ET (byte-identical to Wed 6:24 PM ET pull)) + LIVE FD Showdowns #137142 CHI@DET (53), #137143 PHI@DAL (53), #137144 KC@BUF (54) (Thu Nov 26 7:45 AM ET)"
 wk13_thu_featured_optimal_id,OPT-WK13-THU-1
 wk13_thu_featured_optimal_pts,153.35
@@ -429,3 +429,10 @@ wk13_fullmain_our_mae,3.973
 wk13_fullmain_fd_mae,4.124
 wk13_fullmain_beat_fd_pct,55.6%
 wk13_fullmain_n,214
+wk13_snf_final,LV 16-13 CLE
+wk13_snf_showdown_opt,OPT-WK13-SNF-1 proj 112.41 actual 78.16 hindsight 94.66 on $53000: MVP Deshaun Watson 26.1; FLEX1 Michael Mayer 15.8; FLEX2 Jerry Jeudy 15.5; FLEX3 Matt Gay 13.0; FLEX4 Ashton Jeanty 12.3; FLEX5 Fernando Mendoza 11.96
+wk13_snf_our_mae,3.610
+wk13_snf_fd_mae,2.976
+wk13_snf_beat_fd_pct,44.4%
+wk13_snf_n,27
+wk13_snf_n_excluded,23

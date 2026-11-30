@@ -7,8 +7,8 @@ lock_time,Thanksgiving CHI@DET / PHI@DAL / KC@BUF Final Thu Nov 26 • DEN@PIT F
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Nov 29, 2026 5:01 PM ET (Build 20261129-170149 • Post-Sunday-Early grade: ATL 14-28 MIN, BAL 23-26 HOU (OT), NO 9-19 CIN, NYG 34-30 IND, NYJ 23-12 MIA, TEN 20-37 JAX; ESPN 401873084/085/087/088/089/090 via fdscore.py; 146 boxed / 162 no-box-line excluded; pregame rows copied exactly; 4PM games unchanged/ungraded; historic append only)"
-build_id,20261129-170149
+generated_at,"Sun Nov 29, 2026 7:38 PM ET (Build 20261129-193803 - SNF PRE-LOCK LV@CLE from SEED (seed build 20261127-093737 estimated salaries; no fd-manager lock/live Showdown #); official inactives zeroed: Brock Bowers (TE LV); Dont'e Thornton Jr. (WR LV); Denzel Boston (WR CLE); Dillon Gabriel (QB CLE); Taylen Green (QB CLE); OPT-WK13-SNF-1 109.41 pts $40,200 MVP Deshaun Watson; Main row 1 unchanged; historic/accuracy CSVs untouched)"
+build_id,20261129-193803
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -48,8 +48,8 @@ wk10_all_games_optimal_pts,176.70
 wk10_salary_source,LIVE FD Classic #136184 (11 Sun games)
 wk10_player_count,770
 wk10_game_count,15
-pregame_snapshot_build,20261129-153743
-pregame_snapshot_provenance,Sun Nov 29 late lock build 20261129-153743: NE@LAC WAS@ARI SEA@SF our_proj/fd_proj locked before kickoff; 1pm games locked at 20261129-122808; SNF/MNF unlocked.
+pregame_snapshot_build,20261129-193803
+pregame_snapshot_provenance,Sun Nov 29 SNF pre-lock build 20261129-193803: LV@CLE our_proj/fd_proj locked before kickoff FROM SEED (estimated salaries); earlier late lock 20261129-153743; MNF unlocked.
 model_limitations,"Sunday Main PRE-LOCK uses LIVE FD Classic #137125 salaries (Sun Nov 29 11:45 AM ET). Board featured OPT-WK13-MAIN-1 is the pure max-points PuLP ILP 184.66 pts $59,900; fd-manager stack-constrained OPT-1 181.9 / $59,900 (reference only) applies QB-receiver stacking and team caps not applied to the board headline. SNF LV@CLE and MNF CAR@TB remain ESTIMATED Tuesday-seed. fd_proj is FPPG or synthetic proxy, not a FanDuel vendor forecast."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
@@ -413,3 +413,6 @@ wk13_sunearly_fd_mae,4.078
 wk13_sunearly_beat_fd_pct,56.2%
 wk13_sunearly_n,146
 wk13_sunearly_n_excluded,162
+wk13_snf_featured_optimal_pts,109.41
+wk13_snf_featured_optimal_salary,40200
+wk13_snf_lock_inactives,"Official raiders.com inactives ~3:53 PM ET: LV TE Brock Bowers, WR Dont'e Thornton Jr.; CLE WR Denzel Boston, QB Dillon Gabriel, QB Taylen Green. Zeroed: Brock Bowers (TE LV); Dont'e Thornton Jr. (WR LV); Denzel Boston (WR CLE); Dillon Gabriel (QB CLE); Taylen Green (QB CLE). Absent: "

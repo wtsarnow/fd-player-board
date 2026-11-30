@@ -7,8 +7,8 @@ lock_time,Thanksgiving CHI@DET / PHI@DAL / KC@BUF Final Thu Nov 26 • DEN@PIT F
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Nov 29, 2026 7:41 PM ET (Build 20261129-194145 - SNF PRE-LOCK LV@CLE re-run on LIVE FanDuel Showdown #137235 salaries (fd-manager slate pull 7:34 PM ET; baseline.py w/ current weights.json); zeroed: Brock Bowers (TE LV, O); Denzel Boston (WR CLE, O); Dont'e Thornton Jr. (WR LV, O); Dillon Gabriel (QB CLE, O); Michael Burton (RB CLE, IR); Noah Igbinoghene (WR CLE, O); Taylen Green (QB CLE, O); OPT-WK13-SNF-1 112.41 pts $59,800 MVP Deshaun Watson; Main row 1 unchanged; historic/accuracy CSVs untouched; supersedes seed build 20261129-193803)"
-build_id,20261129-194145
+generated_at,"Sun Nov 29, 2026 8:06 PM ET (Build 20261129-200617 • Post-Sunday-Late grade: NE 35-10 LAC, WSH 27-17 ARI, SEA 17-20 SF; ESPN 401873093/092/091 via fdscore.py; 68 boxed / 94 no-box-line excluded; pregame rows copied exactly; SNF LV@CLE seed/lock rows preserved, ungraded; historic append only)"
+build_id,20261129-200617
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 13 Sunday 1PM GRADED: Main OPT-WK13-MAIN-1 69.34 (1PM boxed only) vs 184.66 proj; MAE ours 3.996 vs FD 4.078; 4PM games next
+headline_status,Week 13 Sunday Main FULLY GRADED: OPT-WK13-MAIN-1 85.04 actual vs 184.66 proj (hindsight 235.64); full-Main MAE ours 3.973 vs FD 4.124; SNF LV@CLE next
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -343,10 +343,10 @@ wk13_gblar_n_graded,22
 wk13_gblar_n_excluded,30
 wk13_gblar_final,"GB@LAR FINAL LAR 26, GB 13 (ESPN 401873079); graded from Tuesday Week 13 seed snapshot 20261124-092934; ESTIMATED Classic salaries; no live FanDuel Week 13 slate or live-salary pre-lock published before kickoff; CALCULATED ESPN-box actuals; fd_proj is historical FPPG / synthetic proxy, not a FanDuel vendor forecast"
 wk13_gblar_no_box_line_policy,"30 seed players with no ESPN box line excluded, NOT zeroed. Excluded: Pierre Strong Jr. (RB GB, ACTIVE), Tutu Atwell (WR LAR, ACTIVE), CJ Daniels (WR LAR, ACTIVE), Jonnu Smith (TE GB, ACTIVE), Mark Redman (TE GB, ACTIVE), Brennan Presley (WR LAR, ACTIVE), Jordan Waters (RB LAR, ACTIVE), Alex Bachman (WR LAR, ACTIVE), Max Klare (TE LAR, ACTIVE), Dan Villari (TE LAR, ACTIVE), Coleman Owen (WR GB, ACTIVE), Matt Orzech (TE GB, ACTIVE), Isaiah Neyor (WR GB, ACTIVE), John Saunders Jr. (WR GB, ACTIVE), Quincy Skinner Jr. (WR GB, ACTIVE), Drake Dabney (TE GB, ACTIVE), Puka Nacua (WR LAR, IR), Josh Jacobs (RB GB, O), Tyrod Taylor (QB GB, ACTIVE), Cam Miller (QB GB, ACTIVE), Stetson Bennett IV (QB LAR, ACTIVE), Ty Simpson (QB LAR, ACTIVE), Matthew Caldwell (QB LAR, IR), Terrance Ferguson (TE LAR, IR), Jordan Whittington (WR LAR, IR), Thomas Yassmin (TE GB, IR), Josh Whyle (TE GB, IR), Jayden Reed (WR GB, IR), Dean Connors (RB LAR, IR), Davante Adams (WR LAR, IR)"
-wk13_todate_our_mae,4.214
-wk13_todate_fd_mae,4.434
-wk13_todate_beat_fd_pct,56.1%
-wk13_todate_n_graded,269
+wk13_todate_our_mae,4.156
+wk13_todate_fd_mae,4.392
+wk13_todate_beat_fd_pct,55.8%
+wk13_todate_n_graded,337
 wk13_thu_salary_source,"LIVE FD Classic #137123 (153 players, Thu Nov 26 9:11 AM ET (byte-identical to Wed 6:24 PM ET pull)) + LIVE FD Showdowns #137142 CHI@DET (53), #137143 PHI@DAL (53), #137144 KC@BUF (54) (Thu Nov 26 7:45 AM ET)"
 wk13_thu_featured_optimal_id,OPT-WK13-THU-1
 wk13_thu_featured_optimal_pts,153.35
@@ -417,3 +417,15 @@ wk13_snf_featured_optimal_pts,112.41
 wk13_snf_featured_optimal_salary,59800
 wk13_snf_lock_inactives,"Official raiders.com/clevelandbrowns.com inactives 6:50-6:53 PM ET + FD O/IR/NA. Zeroed: Brock Bowers (TE LV, O); Denzel Boston (WR CLE, O); Dont'e Thornton Jr. (WR LV, O); Dillon Gabriel (QB CLE, O); Michael Burton (RB CLE, IR); Noah Igbinoghene (WR CLE, O); Taylen Green (QB CLE, O). Not on live slate: Luter (LV), D. Johnson (LV), Butler (LV), Pegues (LV), Hemingway (LV), Brailsford (CLE), Kromah (CLE), Barnett (CLE)"
 wk13_snf_slate_id,137235
+wk13_sunlate_final,"NE 35-10 LAC, WSH 27-17 ARI, SEA 17-20 SF"
+wk13_sunlate_classic_opt_actual,OPT-WK13-MAIN-1 proj 184.66 actual 85.04 (full Main 1PM+4PM; all 9 starters boxed)
+wk13_sunlate_classic_hindsight,235.64 on $59100: QB C.J. Stroud 27.54; RB1 Rhamondre Stevenson 43.0; RB2 Jonathan Taylor 34.4; WR1 Malachi Fields 25.0; WR2 Zay Flowers 22.5; WR3 Carnell Tate 21.1; TE T.J. Hockenson 15.8; FLEX Bijan Robinson 28.3; DEF Minnesota Vikings 18.0
+wk13_sunlate_our_mae,3.924
+wk13_sunlate_fd_mae,4.223
+wk13_sunlate_beat_fd_pct,54.4%
+wk13_sunlate_n,68
+wk13_sunlate_n_excluded,94
+wk13_fullmain_our_mae,3.973
+wk13_fullmain_fd_mae,4.124
+wk13_fullmain_beat_fd_pct,55.6%
+wk13_fullmain_n,214

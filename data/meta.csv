@@ -7,8 +7,8 @@ lock_time,Thanksgiving CHI@DET / PHI@DAL / KC@BUF Final Thu Nov 26 • DEN@PIT F
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Nov 29, 2026 11:56 PM ET (Build 20261129-235607 • Post-SNF grade: LV 16-13 CLE; ESPN 401873086 via fdscore.py; 27 boxed / 23 no-box-line excluded; pregame rows copied exactly; MNF CAR@TB seed rows preserved, ungraded; historic append only)"
-build_id,20261129-235607
+generated_at,"Tue Dec 1, 2026 12:46 AM ET (Build 20261201-004628 • Post-MNF grade: CAR 38-20 TB; ESPN 401873094 via fdscore.py; 26 boxed / 26 no-box-line excluded; pregame rows copied exactly; Tuesday-seed ESTIMATED salaries; historic append only)"
+build_id,20261201-004628
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 13 SNF GRADED: OPT-WK13-SNF-1 78.16 actual vs 112.41 proj (hindsight 94.66); SNF MAE ours 3.610 vs FD 2.976; MNF CAR@TB next
+headline_status,Week 13 MNF GRADED: OPT-WK13-MNF-1 163.23 actual vs 108.88 proj (hindsight 187.38); MNF MAE ours 5.084 vs FD 5.992; Week 13 complete
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -343,10 +343,10 @@ wk13_gblar_n_graded,22
 wk13_gblar_n_excluded,30
 wk13_gblar_final,"GB@LAR FINAL LAR 26, GB 13 (ESPN 401873079); graded from Tuesday Week 13 seed snapshot 20261124-092934; ESTIMATED Classic salaries; no live FanDuel Week 13 slate or live-salary pre-lock published before kickoff; CALCULATED ESPN-box actuals; fd_proj is historical FPPG / synthetic proxy, not a FanDuel vendor forecast"
 wk13_gblar_no_box_line_policy,"30 seed players with no ESPN box line excluded, NOT zeroed. Excluded: Pierre Strong Jr. (RB GB, ACTIVE), Tutu Atwell (WR LAR, ACTIVE), CJ Daniels (WR LAR, ACTIVE), Jonnu Smith (TE GB, ACTIVE), Mark Redman (TE GB, ACTIVE), Brennan Presley (WR LAR, ACTIVE), Jordan Waters (RB LAR, ACTIVE), Alex Bachman (WR LAR, ACTIVE), Max Klare (TE LAR, ACTIVE), Dan Villari (TE LAR, ACTIVE), Coleman Owen (WR GB, ACTIVE), Matt Orzech (TE GB, ACTIVE), Isaiah Neyor (WR GB, ACTIVE), John Saunders Jr. (WR GB, ACTIVE), Quincy Skinner Jr. (WR GB, ACTIVE), Drake Dabney (TE GB, ACTIVE), Puka Nacua (WR LAR, IR), Josh Jacobs (RB GB, O), Tyrod Taylor (QB GB, ACTIVE), Cam Miller (QB GB, ACTIVE), Stetson Bennett IV (QB LAR, ACTIVE), Ty Simpson (QB LAR, ACTIVE), Matthew Caldwell (QB LAR, IR), Terrance Ferguson (TE LAR, IR), Jordan Whittington (WR LAR, IR), Thomas Yassmin (TE GB, IR), Josh Whyle (TE GB, IR), Jayden Reed (WR GB, IR), Dean Connors (RB LAR, IR), Davante Adams (WR LAR, IR)"
-wk13_todate_our_mae,4.115
-wk13_todate_fd_mae,4.287
-wk13_todate_beat_fd_pct,54.9%
-wk13_todate_n_graded,364
+wk13_todate_our_mae,4.180
+wk13_todate_fd_mae,4.400
+wk13_todate_beat_fd_pct,55.9%
+wk13_todate_n_graded,390
 wk13_thu_salary_source,"LIVE FD Classic #137123 (153 players, Thu Nov 26 9:11 AM ET (byte-identical to Wed 6:24 PM ET pull)) + LIVE FD Showdowns #137142 CHI@DET (53), #137143 PHI@DAL (53), #137144 KC@BUF (54) (Thu Nov 26 7:45 AM ET)"
 wk13_thu_featured_optimal_id,OPT-WK13-THU-1
 wk13_thu_featured_optimal_pts,153.35
@@ -391,7 +391,7 @@ wk13_fri_featured_optimal_pts,93.72
 wk13_fri_featured_optimal_salary,59600
 wk13_fri_status,LIVE FD Showdown #137180 morning prep (pull Fri Nov 27 9:07 AM ET); not a pre-lock; 2:35 PM ET lock is a separate run
 wk13_snf_status,SNF LV@CLE Showdown not posted; Tuesday-seed ESTIMATED rows retained
-wk13_mnf_status,MNF CAR@TB Showdown not posted; Tuesday-seed ESTIMATED rows retained
+wk13_mnf_status,GRADED from Tuesday-seed ESTIMATED Classic salaries; no live FanDuel MNF Showdown was posted before kickoff
 wk13_fri_lock_inactives,"Official DEN@PIT inactives (NFL.com/steelers.com ~1:30 PM ET): DEN QB Sam Ehlinger, WR Lil'Jordan Humphrey, TE Dallen Bentley (S Rapp, OL Ortega/Casey); PIT WR Kaden Wetjen, QB Drew Allar, RB Eli Heidenreich (CB Murphy-Bunting, LB Holcomb/Highsmith, DE Rubio); all fantasy-relevant inactives already zeroed (O) in fd-manager lock baseline; Mason Rudolph starts at QB"
 wk13_denpit_final,"PIT 27, DEN 5 (ESPN 401873083)"
 wk13_denpit_showdown_opt,OPT-WK13-FRI-1 proj 93.72 actual 45.36 hindsight 82.78 on $55800: MVP Pittsburgh Steelers 33.0; FLEX1 Jonah Coleman 11.2; FLEX2 DK Metcalf 11.1; FLEX3 Chris Boswell 10.0; FLEX4 Mason Rudolph 9.68; FLEX5 Jaylen Waddle 7.8
@@ -436,3 +436,21 @@ wk13_snf_fd_mae,2.976
 wk13_snf_beat_fd_pct,44.4%
 wk13_snf_n,27
 wk13_snf_n_excluded,23
+updated_at_et,"Tue Dec 1, 2026 12:46 AM ET"
+wk13_mnf_final,CAR 38-20 TB
+wk13_mnf_showdown_opt,OPT-WK13-MNF-1 proj 108.88 actual 163.23 hindsight 187.38 on $45450: MVP Chuba Hubbard 67.5; FLEX1 Bucky Irving 31.7; FLEX2 Jalen Coker 28.2; FLEX3 Bryce Young 23.16; FLEX4 Baker Mayfield 19.92; FLEX5 Emeka Egbuka 16.9
+wk13_mnf_featured_optimal_id,OPT-WK13-MNF-1
+wk13_mnf_featured_optimal_pts,108.88
+wk13_mnf_featured_optimal_salary,47000
+wk13_mnf_featured_optimal_actual,163.23
+wk13_mnf_featured_optimal_proj,108.88
+wk13_mnf_hindsight_optimal_note,"Hindsight Showdown optimal (box-matched only, MVP 1.5x salary/points, $60,000 cap, ESTIMATED Classic salaries — no live MNF Showdown slate) scored 187.38 on $45450: MVP Chuba Hubbard 67.5; FLEX1 Bucky Irving 31.7; FLEX2 Jalen Coker 28.2; FLEX3 Bryce Young 23.16; FLEX4 Baker Mayfield 19.92; FLEX5 Emeka Egbuka 16.9"
+wk13_mnf_our_mae,5.084
+wk13_mnf_fd_mae,5.992
+wk13_mnf_beat_fd_pct,69.2%
+wk13_mnf_n,26
+wk13_mnf_n_excluded,26
+wk13_mnf_our_rho,0.7369
+wk13_mnf_fd_rho,0.6525
+wk13_mnf_salary_source,ESTIMATED Classic salaries (Tuesday seed); no live FanDuel MNF Showdown # posted before kickoff
+wk13_mnf_no_box_line_policy,"Players with no ESPN box line excluded, not zeroed"

@@ -1,14 +1,14 @@
 key,value
-title,"Week 13 Sunday Late PRE-LOCK Board (LIVE FD #137125, pull Sun 11:45 AM ET) • 4pm inactives zeroed • DEN@PIT, Thanksgiving trio, GB@LAR GRADED"
-active_week,13
-slate_id,WK13-SUNMAIN-137125
-contest_name,"Week 13 Sunday Main Classic Board LATE PRE-LOCK (Featured Optimal OPT-WK13-MAIN-1: 184.66 v9 pts • $59,900 • LIVE FD Classic #137125 salaries, Sun Nov 29 11:45 AM ET)"
-lock_time,Thanksgiving CHI@DET / PHI@DAL / KC@BUF Final Thu Nov 26 • DEN@PIT Fri Nov 27 3:00 PM ET • Sun Main 1:00 PM ET Nov 29 • SNF LV@CLE 8:20 PM ET • MNF CAR@TB Mon Nov 30 8:15 PM ET
+title,Week 14 Pre-Game Player Selection Board (ESTIMATED salaries) • Week 13 Final
+active_week,14
+slate_id,WK14-SEED-ESTIMATED
+contest_name,"Week 14 Sunday Main Classic Board (Featured Optimal OPT-WK14-MAIN-1: 180.60 v9 pts • $59,900 • ESTIMATED salaries — no live FanDuel Week 14 slate posted)"
+lock_time,TNF KC@LAR Thu Dec 3 8:15 PM ET • Sun Main 1:00/4:05/4:25 PM ET Dec 6 • SNF HOU@PIT 8:20 PM ET • MNF DAL@SEA Mon Dec 7 8:15 PM ET (Week 14 ESTIMATED seed)
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Tue Dec 1, 2026 12:46 AM ET (Build 20261201-004628 • Post-MNF grade: CAR 38-20 TB; ESPN 401873094 via fdscore.py; 26 boxed / 26 no-box-line excluded; pregame rows copied exactly; Tuesday-seed ESTIMATED salaries; historic append only)"
-build_id,20261201-004628
+generated_at,"Tue Dec 1, 2026 7:08 AM ET (Build 20261201-070803 • Tue weekly wrap: Week 13 finalized incl. MNF CAR 38-20 TB; Week 14 seed from deterministic wk14-seed baseline + PuLP Classic; ALL salaries ESTIMATED from Week 13 live Classic #137125/#137123 and prior verified Classic boards; no live FD Week 14 slate; local commit only)"
+build_id,20261201-070803
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -17,7 +17,7 @@ weather_bot,@fd-stadium-weather
 weather_bot_id,53977200-89b4-45e7-8791-b8a378bbc2d3
 pregame_schedule,Thu 9AM (TNF) • Fri 9AM (Sun Main/SNF) • Mon 9AM (MNF) • Refresh 3h Pre-Kickoff
 postgame_schedule,Tue 9AM Weekly Wrap (Finalize Wk8 Actuals vs Projections + Seed Wk9 Board)
-historic_weeks_covered,"Weeks 3-12 rows unchanged; Week 13 Wed GB@LAR + Thanksgiving trio appended (73 boxed players, no-box-line excluded)"
+historic_weeks_covered,Weeks 3-13 historic_*.csv byte-preserved (no new historic rows this wrap); Week 13 accuracy finalized in accuracy_*.csv
 overall_our_rho,0.6518
 overall_fd_rho,0.4492
 overall_rho_gain,+0.2026
@@ -50,25 +50,25 @@ wk10_player_count,770
 wk10_game_count,15
 pregame_snapshot_build,20261129-194145
 pregame_snapshot_provenance,Sun Nov 29 SNF pre-lock build 20261129-194145: LV@CLE our_proj/fd_proj locked before kickoff from LIVE FD Showdown #137235 (replaces seed build 20261129-193803); earlier late lock 20261129-153743; MNF unlocked.
-model_limitations,"Sunday Main PRE-LOCK uses LIVE FD Classic #137125 salaries (Sun Nov 29 11:45 AM ET). Board featured OPT-WK13-MAIN-1 is the pure max-points PuLP ILP 184.66 pts $59,900; fd-manager stack-constrained OPT-1 181.9 / $59,900 (reference only) applies QB-receiver stacking and team caps not applied to the board headline. SNF LV@CLE and MNF CAR@TB remain ESTIMATED Tuesday-seed. fd_proj is FPPG or synthetic proxy, not a FanDuel vendor forecast."
+model_limitations,"Week 14 seed: nflverse Week 14 (nflverse week 13) injury reports not posted yet (Tuesday); tags are last official FanDuel statuses (Week 13 live slates) plus IR carry-forward. Prior-team stale rows dropped using the latest nflverse weekly roster (week 12; week 13 roster not posted). QB starters come from data/qb_starters.csv overrides (none for nflverse week 13) else the nflverse depth-chart gate (refreshed 2026-12-01). Strategy-exchange packets generated deterministically for nflverse week 13 from weeks 1-12 inputs. Byes: BAL, IND, LV, NYJ. TNF/SNF/MNF are seeded as per-game Showdown optimals only; the featured headline is the Sunday Main pure max-points ILP."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 13 MNF GRADED: OPT-WK13-MNF-1 163.23 actual vs 108.88 proj (hindsight 187.38); MNF MAE ours 5.084 vs FD 5.992; Week 13 complete
+headline_status,Week 14 Tuesday seed; ESTIMATED salaries pending live FanDuel; not a pre-lock entry
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
-publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
+publish_status,"LOCAL ONLY (committed locally, NOT pushed/published)"
 wk10_our_mae,3.671
 wk10_historical_synthetic_proxy_mae,4.01
 afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401873046/049/047/048). SNF TB@CHI FINAL CHI 27-24 (ESPN 401873050). MNF BUF@MIN FINAL BUF 23-6 (ESPN 401873051) graded this run.
 early_draft_preserved,Unpublished early draft build 20261108-170406 and afternoon draft build 20261108-200626 historic bytes preserved as prefix; SNF append-only
 snf_final,"TB@CHI FINAL CHI 27, TB 24 (ESPN 401873050); graded with Friday Classic-price forecasts only; provisional 136321-review baseline/mock NOT used"
 snf_stale_seed_lineup_note,"Friday OPT-WK10-SNF-1 seed (Classic salaries, NOT live Showdown) MVP Caleb Williams + Swift/Irving/Burden III/Mayfield/Odunze scored 95.66 Showdown pts (MVP 1.5x). STALE Friday Classic-price seed — NOT a valid pre-lock."
-salary_source,"LIVE FD Classic #137125 Sunday Main (470 players, 9 games, pull Sun Nov 29 11:45 AM ET); SNF LV@CLE and MNF CAR@TB remain Tuesday-seed ESTIMATED (not used in featured lineup); graded rows preserved"
-player_count,831
-featured_optimal_id,OPT-WK13-MAIN-1
-featured_optimal_pts,184.66
+salary_source,ESTIMATED (no live FanDuel Week 14 slate posted)
+player_count,774
+featured_optimal_id,OPT-WK14-MAIN-1
+featured_optimal_pts,180.60
 featured_optimal_salary,59900
 mnf_final,"BUF@MIN FINAL BUF 23, MIN 6 (ESPN 401873051); graded from PRE-LOCK live Showdown #136436 snapshot 20261109-175813; CALCULATED ESPN-box actuals"
 mnf_featured_seed_lineup_note,"OPT-WK10-MNF-1 (LIVE Showdown #136436, proj 101.56, $59,800) MVP Josh Allen + Cook/DJ Moore/Addison/Hockenson/K. Coleman scored 57.89 Showdown pts (MVP 1.5x). Calculated actuals, not official FanDuel results."
@@ -436,7 +436,7 @@ wk13_snf_fd_mae,2.976
 wk13_snf_beat_fd_pct,44.4%
 wk13_snf_n,27
 wk13_snf_n_excluded,23
-updated_at_et,"Tue Dec 1, 2026 12:46 AM ET"
+updated_at_et,"Tue Dec 1, 2026 7:08 AM ET"
 wk13_mnf_final,CAR 38-20 TB
 wk13_mnf_showdown_opt,OPT-WK13-MNF-1 proj 108.88 actual 163.23 hindsight 187.38 on $45450: MVP Chuba Hubbard 67.5; FLEX1 Bucky Irving 31.7; FLEX2 Jalen Coker 28.2; FLEX3 Bryce Young 23.16; FLEX4 Baker Mayfield 19.92; FLEX5 Emeka Egbuka 16.9
 wk13_mnf_featured_optimal_id,OPT-WK13-MNF-1
@@ -454,3 +454,26 @@ wk13_mnf_our_rho,0.7369
 wk13_mnf_fd_rho,0.6525
 wk13_mnf_salary_source,ESTIMATED Classic salaries (Tuesday seed); no live FanDuel MNF Showdown # posted before kickoff
 wk13_mnf_no_box_line_policy,"Players with no ESPN box line excluded, not zeroed"
+wk14_featured_optimal_id,OPT-WK14-MAIN-1
+wk14_featured_optimal_pts,180.60
+wk14_featured_optimal_salary,59900
+wk14_all_games_optimal_pts,180.60
+wk14_salary_source,"ESTIMATED (no live FanDuel Week 14 slate; Week 13 live Classic #137125/#137123 and prior verified Classic, mapped Showdown)"
+wk14_player_count,774
+wk14_game_count,14
+wk14_byes,"BAL, IND, LV, NYJ"
+wk14_tnf,KC@LAR Thu Dec 3 8:15 PM ET
+wk14_snf,HOU@PIT Sun Dec 6 8:20 PM ET
+wk14_mnf,DAL@SEA Mon Dec 7 8:15 PM ET
+wk13_final_our_mae_nflverse,3.955
+wk13_final_fd_mae_nflverse,4.081
+wk13_final_our_rho_nflverse,0.7363
+wk13_final_fd_rho_nflverse,0.6854
+wk13_final_beat_fd_pct_nflverse,58.9%
+wk13_final_n_head_to_head_nflverse,1151
+wk13_final_slates_nflverse,137123+137125+137142+137143+137144+137160+137161+137173+137175+137176+137178+137180+137235
+wk13_final_note,"Final Week 13 (board week 13 = nflverse week 12) from accuracy_weekly.csv after nflverse refresh 2026-12-01 05:03 ET (stats/pbp) and 06:45 ET (schedules) incl. MNF CAR 38-20 TB; nflverse-based metrics on official live slates only (no live Wed GB@LAR or MNF Showdown export; CAR@TB appears on Classics #137175/#137176/#137178). Snap counts for MNF CAR@TB were not yet in the 2026-11-30 07:02 ET snap_counts release, so MNF players are graded from stat lines / PBP DST. Distinct from wk13_todate_* / wk13_mnf_* ESPN-box metrics in historic_*.csv."
+season_to_date_our_mae_nflverse,4.017
+season_to_date_fd_mae_nflverse,4.126
+season_to_date_beat_fd_pct_nflverse,57.1%
+season_to_date_n_head_to_head_nflverse,2802

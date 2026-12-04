@@ -1,14 +1,14 @@
 key,value
-title,Week 14 Thursday Night Football Board (KC@LAR Thu Dec 3 8:15 PM ET) • ESTIMATED salaries
+title,Week 14 Thursday Night Football Board (KC@LAR Thu Dec 3 8:15 PM ET) • LIVE FD Showdown #137384 salaries
 active_week,14
-slate_id,WK14-TNF-ESTIMATED
-contest_name,"Week 14 TNF KC@LAR Showdown Board (Featured Optimal OPT-WK14-TNF-1: 100.41 v9 pts • $49,600 • MVP Kenneth Walker III • ESTIMATED salaries — no official FD Showdown export)"
-lock_time,TNF KC@LAR Thu Dec 3 8:15 PM ET • Sun Main 1:00/4:05/4:25 PM ET Dec 6 • SNF HOU@PIT 8:20 PM ET • MNF DAL@SEA Mon Dec 7 8:15 PM ET (TNF PRE-LOCK 7:35 PM ET; salaries ESTIMATED)
+slate_id,WK14-TNF-137384
+contest_name,"Week 14 TNF KC@LAR Showdown Board (Featured Optimal OPT-WK14-TNF-1: 90.39 v9 pts • $59,900 • MVP Kenneth Walker III • LIVE FD Showdown #137384 salaries)"
+lock_time,TNF KC@LAR Thu Dec 3 8:15 PM ET • Sun Main 1:00/4:05/4:25 PM ET Dec 6 • SNF HOU@PIT 8:20 PM ET • MNF DAL@SEA Mon Dec 7 8:15 PM ET (TNF LIVE PRE-LOCK re-snapshot before kickoff; LIVE FD Showdown #137384 salaries)
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Thu Dec 3, 2026 7:35 PM ET (Build 20261203-193546 • Thu TNF PRE-LOCK: official 5:51 PM ET inactives (Butker, Nussmeier, Simpson) zeroed + official nflverse week-13 injuries + updated lines total 42.5 / KC -1.5 (implied KC 22.0 / LAR 20.5); deterministic baseline + PuLP Showdown; salaries remain ESTIMATED Classic from Tue Wk14 seed (no official FD contest CSV; FanDuel lobby requires sign-in); official O/IR/D -> 0; historic rows byte-preserved; Sunday/SNF/MNF remain Tuesday-seed ESTIMATED Classic; PRE-LOCK before 8:15 PM ET kickoff)"
-build_id,20261203-193546
+generated_at,"Thu Dec 3, 2026 8:05 PM ET (Build 20261203-200554 - TNF PRE-LOCK KC@LAR re-run on LIVE FanDuel Showdown #137384 salaries (fd-manager slate/baseline pull); zeroed: Davante Adams (WR LAR, IR); Harrison Butker (K KC, O); Jalen Royals (WR KC, IR); Davis Allen (TE LAR, IR); Tyquan Thornton (WR KC, IR); Blake Grupe (K LAR, IR); Jared Wiley (TE KC, IR); Jordan Whittington (WR LAR, IR); Dean Connors (RB LAR, IR); Matthew Caldwell (QB LAR, IR); Jeff Caldwell (WR KC, IR); Jimmy Holiday (WR KC, IR); Garrett Nussmeier (QB KC, O); John Michael Gyllenborg (TE KC, IR); Terrance Ferguson (TE LAR, IR); Puka Nacua (WR LAR, IR); Brashard Smith (RB KC, IR); Ty Simpson (QB LAR, O); OPT-WK14-TNF-1 90.39 pts $59,900 MVP Kenneth Walker III; Sunday/SNF/MNF Tuesday-seed rows unchanged; historic/accuracy CSVs untouched; auto-tune FROZEN; supersedes estimated lock build 20261203-193546)"
+build_id,20261203-200554
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -48,28 +48,28 @@ wk10_all_games_optimal_pts,176.70
 wk10_salary_source,LIVE FD Classic #136184 (11 Sun games)
 wk10_player_count,770
 wk10_game_count,15
-pregame_snapshot_build,20261129-194145
-pregame_snapshot_provenance,Sun Nov 29 SNF pre-lock build 20261129-194145: LV@CLE our_proj/fd_proj locked before kickoff from LIVE FD Showdown #137235 (replaces seed build 20261129-193803); earlier late lock 20261129-153743; MNF unlocked.
-model_limitations,"TNF KC@LAR uses Tuesday-seed ESTIMATED Classic salaries (no official FanDuel Showdown players-list export this morning) and a this-morning baseline with official nflverse week-13 injury reports plus week-13 weekly-roster RES->IR, and updated nflverse lines (total 42.5, KC -1.5; implied KC 22.0 / LAR 20.5; roof dome / matrixturf). Official O/D zeroed: Garrett Nussmeier (O), Harrison Butker (O), Jalen Royals (O), Ty Simpson (O). IR (roster RES and/or official IR): Brashard Smith, Davante Adams, Davis Allen, Dean Connors, Jared Wiley, Jeff Caldwell, Jimmy Holiday, John Michael Gyllenborg, Jordan Whittington, Matthew Caldwell, Puka Nacua, Terrance Ferguson, Tyquan Thornton. Q left ACTIVE: none. Kenneth Walker III (week-13 full participation, no report_status, roster ACT) is ACTIVE; prior seed O/Groin cleared. Noah Gray (full participation, no report_status, roster ACT) ACTIVE; prior seed Q/Ribs cleared. Jalen Royals official Out (Ankle) / roster RES zeroed. Davis Allen roster RES (was seed Q) treated as IR and zeroed. QB starters Patrick Mahomes / Matthew Stafford (confirmed-starter gate). Official inactives applied (KC: Butker K, Nussmeier QB3, Trey Smith/Ezeudu/Moore/Norman-Lott/Woods; LAR: Simpson QB3, Shelton, Murchison, Peterson III, D. Johnson); only skill/K/QB rows exist in pool. Sunday/SNF/MNF rows and all_games Classic optimals remain Tuesday-seed ESTIMATED salaries and were not recomputed. fd_proj is historical FPPG or synthetic proxy, NOT a FanDuel vendor forecast. Pre-lock snapshot."
+pregame_snapshot_build,20261203-200554
+pregame_snapshot_provenance,Thu Dec 3 TNF pre-lock build 20261203-200554: KC@LAR our_proj/fd_proj locked before kickoff from LIVE FD Showdown #137384 (replaces estimated lock build 20261203-193546); Sunday/SNF/MNF unlocked.
+model_limitations,"TNF KC@LAR uses LIVE FanDuel Showdown #137384 salaries and fd-manager baseline.py output (current frozen weights.json). Official inactives + FD O/IR/NA zeroed: Davante Adams (WR LAR, IR); Harrison Butker (K KC, O); Jalen Royals (WR KC, IR); Davis Allen (TE LAR, IR); Tyquan Thornton (WR KC, IR); Blake Grupe (K LAR, IR); Jared Wiley (TE KC, IR); Jordan Whittington (WR LAR, IR); Dean Connors (RB LAR, IR); Matthew Caldwell (QB LAR, IR); Jeff Caldwell (WR KC, IR); Jimmy Holiday (WR KC, IR); Garrett Nussmeier (QB KC, O); John Michael Gyllenborg (TE KC, IR); Terrance Ferguson (TE LAR, IR); Puka Nacua (WR LAR, IR); Brashard Smith (RB KC, IR); Ty Simpson (QB LAR, O). Kenneth Walker III and Noah Gray remain ACTIVE on the live list. Sunday/SNF/MNF rows and all_games Classic optimals remain Tuesday-seed ESTIMATED salaries and were not recomputed. fd_proj is live-slate FPPG (not a FanDuel vendor forecast). Auto-tune FROZEN. Pre-lock re-snapshot superseding estimated lock 20261203-193546."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 14 TNF PRE-LOCK; ESTIMATED salaries; official inactives applied
+headline_status,Week 14 TNF LIVE PRE-LOCK; LIVE FD Showdown #137384 salaries; official inactives applied
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
-publish_status,LOCAL DRAFT pending GitHub data/*.csv publish
+publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
 wk10_historical_synthetic_proxy_mae,4.01
 afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401873046/049/047/048). SNF TB@CHI FINAL CHI 27-24 (ESPN 401873050). MNF BUF@MIN FINAL BUF 23-6 (ESPN 401873051) graded this run.
 early_draft_preserved,Unpublished early draft build 20261108-170406 and afternoon draft build 20261108-200626 historic bytes preserved as prefix; SNF append-only
 snf_final,"TB@CHI FINAL CHI 27, TB 24 (ESPN 401873050); graded with Friday Classic-price forecasts only; provisional 136321-review baseline/mock NOT used"
 snf_stale_seed_lineup_note,"Friday OPT-WK10-SNF-1 seed (Classic salaries, NOT live Showdown) MVP Caleb Williams + Swift/Irving/Burden III/Mayfield/Odunze scored 95.66 Showdown pts (MVP 1.5x). STALE Friday Classic-price seed — NOT a valid pre-lock."
-salary_source,ESTIMATED (Tue Wk14 seed Classic salaries; no official FanDuel Week 14 TNF Showdown export this morning)
-player_count,56
+salary_source,LIVE FanDuel Showdown #137384 (fd-manager slate pull; official inactives + FD O/IR/NA zeroed)
+player_count,61
 featured_optimal_id,OPT-WK14-TNF-1
-featured_optimal_pts,100.41
-featured_optimal_salary,49600
+featured_optimal_pts,90.39
+featured_optimal_salary,59900
 mnf_final,"BUF@MIN FINAL BUF 23, MIN 6 (ESPN 401873051); graded from PRE-LOCK live Showdown #136436 snapshot 20261109-175813; CALCULATED ESPN-box actuals"
 mnf_featured_seed_lineup_note,"OPT-WK10-MNF-1 (LIVE Showdown #136436, proj 101.56, $59,800) MVP Josh Allen + Cook/DJ Moore/Addison/Hockenson/K. Coleman scored 57.89 Showdown pts (MVP 1.5x). Calculated actuals, not official FanDuel results."
 mnf_hindsight_optimal_note,"Hindsight Showdown optimal (box-matched only, MVP 1.5x salary/points, $60,000 cap) scored 89.41 on $51900: MVP James Cook III + Buffalo Bills, Josh Allen, Tyler Bass, Will Reichard, Keleki Latu."
@@ -477,7 +477,9 @@ season_to_date_our_mae_nflverse,4.017
 season_to_date_fd_mae_nflverse,4.126
 season_to_date_beat_fd_pct_nflverse,57.1%
 season_to_date_n_head_to_head_nflverse,2802
-wk14_tnf_salary_source,ESTIMATED (Tue Wk14 seed Classic salaries; no official FanDuel Week 14 TNF Showdown export this morning)
+wk14_tnf_salary_source,LIVE FanDuel Showdown #137384 (fd-manager slate pull; official inactives + FD O/IR/NA zeroed)
 wk14_tnf_featured_optimal_id,OPT-WK14-TNF-1
-wk14_tnf_featured_optimal_pts,100.41
-wk14_tnf_featured_optimal_salary,49600
+wk14_tnf_featured_optimal_pts,90.39
+wk14_tnf_featured_optimal_salary,59900
+wk14_tnf_slate_id,137384
+wk14_tnf_lock_inactives,"Official 5:51 PM ET inactives (Butker, Nussmeier, Ty Simpson) + FD O/IR/NA on live Showdown #137384. Zeroed: Davante Adams (WR LAR, IR); Harrison Butker (K KC, O); Jalen Royals (WR KC, IR); Davis Allen (TE LAR, IR); Tyquan Thornton (WR KC, IR); Blake Grupe (K LAR, IR); Jared Wiley (TE KC, IR); Jordan Whittington (WR LAR, IR); Dean Connors (RB LAR, IR); Matthew Caldwell (QB LAR, IR); Jeff Caldwell (WR KC, IR); Jimmy Holiday (WR KC, IR); Garrett Nussmeier (QB KC, O); John Michael Gyllenborg (TE KC, IR); Terrance Ferguson (TE LAR, IR); Puka Nacua (WR LAR, IR); Brashard Smith (RB KC, IR); Ty Simpson (QB LAR, O). Named official inactives not on live slate: none."

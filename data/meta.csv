@@ -7,8 +7,8 @@ lock_time,TNF KC@LAR Thu Dec 3 8:15 PM ET • Sun Main 1:00/4:05/4:25 PM ET Dec 
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Thu Dec 3, 2026 8:05 PM ET (Build 20261203-200554 - TNF PRE-LOCK KC@LAR re-run on LIVE FanDuel Showdown #137384 salaries (fd-manager slate/baseline pull); zeroed: Davante Adams (WR LAR, IR); Harrison Butker (K KC, O); Jalen Royals (WR KC, IR); Davis Allen (TE LAR, IR); Tyquan Thornton (WR KC, IR); Blake Grupe (K LAR, IR); Jared Wiley (TE KC, IR); Jordan Whittington (WR LAR, IR); Dean Connors (RB LAR, IR); Matthew Caldwell (QB LAR, IR); Jeff Caldwell (WR KC, IR); Jimmy Holiday (WR KC, IR); Garrett Nussmeier (QB KC, O); John Michael Gyllenborg (TE KC, IR); Terrance Ferguson (TE LAR, IR); Puka Nacua (WR LAR, IR); Brashard Smith (RB KC, IR); Ty Simpson (QB LAR, O); OPT-WK14-TNF-1 90.39 pts $59,900 MVP Kenneth Walker III; Sunday/SNF/MNF Tuesday-seed rows unchanged; historic/accuracy CSVs untouched; auto-tune FROZEN; supersedes estimated lock build 20261203-193546)"
-build_id,20261203-200554
+generated_at,"Fri Dec 4, 2026 12:03 AM ET (Build 20261204-000301 • Post-TNF grade: KC 17-10 LAR; ESPN 401873096 via fdscore.py; 26 boxed / 35 no-box-line excluded; pregame rows copied exactly; Sunday rows unchanged; historic append only)"
+build_id,20261204-000301
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 14 TNF LIVE PRE-LOCK; LIVE FD Showdown #137384 salaries; official inactives applied
+headline_status,Week 14 Thursday Night KC@LAR GRADED (KC 17-10): Showdown OPT-WK14-TNF-1 63.69 vs 90.39 proj; MAE ours 2.999 vs FD 3.517; Sunday Main next
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -483,3 +483,14 @@ wk14_tnf_featured_optimal_pts,90.39
 wk14_tnf_featured_optimal_salary,59900
 wk14_tnf_slate_id,137384
 wk14_tnf_lock_inactives,"Official 5:51 PM ET inactives (Butker, Nussmeier, Ty Simpson) + FD O/IR/NA on live Showdown #137384. Zeroed: Davante Adams (WR LAR, IR); Harrison Butker (K KC, O); Jalen Royals (WR KC, IR); Davis Allen (TE LAR, IR); Tyquan Thornton (WR KC, IR); Blake Grupe (K LAR, IR); Jared Wiley (TE KC, IR); Jordan Whittington (WR LAR, IR); Dean Connors (RB LAR, IR); Matthew Caldwell (QB LAR, IR); Jeff Caldwell (WR KC, IR); Jimmy Holiday (WR KC, IR); Garrett Nussmeier (QB KC, O); John Michael Gyllenborg (TE KC, IR); Terrance Ferguson (TE LAR, IR); Puka Nacua (WR LAR, IR); Brashard Smith (RB KC, IR); Ty Simpson (QB LAR, O). Named official inactives not on live slate: none."
+wk14_kclar_final,"KC 17, LAR 10 (ESPN 401873096)"
+wk14_kclar_showdown_opt,OPT-WK14-TNF-1 proj 90.39 actual 63.69 hindsight 90.74 on $59700: MVP Patrick Mahomes 27.3; FLEX1 Kenneth Walker III 17.5; FLEX2 Blake Corum 15.0; FLEX3 Josh Downs 12.6; FLEX4 Matthew Stafford 10.24; FLEX5 Max Klare 8.1
+wk14_kclar_our_mae,2.999
+wk14_kclar_fd_mae,3.517
+wk14_kclar_beat_fd_pct,61.5%
+wk14_kclar_n,26
+wk14_kclar_n_excluded,35
+wk14_todate_our_mae,2.999
+wk14_todate_fd_mae,3.517
+wk14_todate_beat_fd_pct,61.5%
+wk14_todate_n_graded,26

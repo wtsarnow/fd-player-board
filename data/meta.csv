@@ -7,8 +7,8 @@ lock_time,"Sun Main 1:00 PM locked 12:28 PM ET • 4:05/4:25 PM late lock Sun De
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Dec 6, 2026 3:38 PM ET (Build 20261206-153849 • Sunday late 4:05/4:25 PM ET PRE-LOCK: official team-site inactives zeroed on MIA@DEN / PHI@ARI / BUF@NE / CAR@MIN; Main OPT-WK14-MAIN-1 175.48 pts $60,000 pure max-points PuLP ILP; late-only OPT-WK14-LATE-1 154.73; 1pm/TNF/SNF/MNF rows and historic/accuracy CSVs untouched; auto-tune FROZEN)"
-build_id,20261206-153849
+generated_at,"Sun Dec 6, 2026 5:09 PM ET (Build 20261206-170944 • Post-Sunday-Early grade: CIN 10-27 CLE, DET 20-12 ATL, GB 33-20 NO, JAX 9-27 CHI, LAC 12-20 TB, SF 33-23 NYG, WAS 20-27 TEN; ESPN 401873097/098/099/100/101/095/102 via fdscore.py; 173 boxed / 180 no-box-line excluded; pregame rows copied exactly; 4PM games unchanged/ungraded; historic append only)"
+build_id,20261206-170944
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 14 Sunday LATE PRE-LOCK; OPT-WK14-MAIN-1 175.48/$60,000; official 4pm inactives zeroed"
+headline_status,Week 14 Sunday 1PM GRADED: Main OPT-WK14-MAIN-1 104.70 (1PM boxed only) vs 175.48 proj; MAE ours 4.028 vs FD 4.176; 4PM games next
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -490,10 +490,10 @@ wk14_kclar_fd_mae,3.517
 wk14_kclar_beat_fd_pct,61.5%
 wk14_kclar_n,26
 wk14_kclar_n_excluded,35
-wk14_todate_our_mae,2.999
-wk14_todate_fd_mae,3.517
-wk14_todate_beat_fd_pct,61.5%
-wk14_todate_n_graded,26
+wk14_todate_our_mae,3.894
+wk14_todate_fd_mae,4.090
+wk14_todate_beat_fd_pct,51.3%
+wk14_todate_n_graded,199
 wk14_salary_source_detail,"LIVE FD Classic #137393 Sunday Main (561 players, 11 games, pull Sun Dec 6 11:47 AM ET) + LIVE FD Showdown #137587 HOU@PIT (55 players, pull Sun Dec 6 11:47 AM ET); TNF KC@LAR LIVE Showdown #137384 (graded); MNF DAL@SEA remains Tuesday-seed ESTIMATED (Showdown not posted)"
 wk14_fdmanager_stack_reference,"fd-manager stack-constrained (optimize.py: weights.json max_per_team/stack_qb_with_min_receivers) OPT-WK14-MAIN-1 174.90 / $59,900 (reference only; not featured): Cam Ward + Bucky Irving + Tony Pollard + Chris Olave + Matthew Golden + Drake London + Trey McBride + Carnell Tate + Tennessee Titans"
 wk14_main_slate_id,137393
@@ -514,3 +514,11 @@ wk14_late_optimal_id,OPT-WK14-LATE-1
 wk14_late_optimal_pts,154.73
 wk14_late_optimal_salary,60000
 wk14_late_lock_inactives,"Official team-site inactives (broncos.com 12:30 PM, patriots.com 2:57 PM, panthers.com 2:58 PM ET, Eagles/Cardinals/Dolphins/Vikings via club posts and beat reports ~2:30-3:10 PM ET). Zeroed: Justin Joly (TE MIA); Jared Wayne (WR MIA); Sam Ehlinger (QB DEN); Lil'Jordan Humphrey (WR DEN); Dallen Bentley (TE DEN); Dallas Goedert (TE PHI); Cole Payton (QB PHI); Carson Beck (QB ARI); Joey Aguilar (QB ARI); Bam Knight (RB ARI); Keon Coleman (WR BUF); Drake Maye (QB NE); Ja'Tavion Sanders (TE CAR); Haynes King (QB CAR); Myles Price (WR MIN); Carson Wentz (QB MIN); Max Brosmer (QB MIN). Not on board: JuJu Brents (MIA); Willie Gay Jr. (MIA); Bradley Pinion (MIA); Christian Haynes (MIA); Austin Jackson (MIA); Taylor Rapp (DEN); Kage Casey (DEN); Marcus Epps (PHI); Jonathan Jones (PHI); Ajani Cornelius (PHI); A.J. Epenesa (PHI); Cody Simon (ARI); Max Melton (ARI); Eku Leota (ARI); Jon Gaines II (ARI); Jalon Kilgore (BUF); Mike Danna (BUF); Jude Bowry (BUF); T.J. Sanders (BUF); Carlton Davis (NE); Christian Barmore (NE); Karon Prunty (NE); Marcus Bryant (NE); Dametrious Crownover (NE); Sam Hecht (CAR); TeRah Edwards (CAR); Aaron Hall (CAR); Isaiah Rodgers (MIN); Blake Cashman (MIN); Henry Byrd (MIN)"
+wk14_sunearly_final,"CIN 10-27 CLE, DET 20-12 ATL, GB 33-20 NO, JAX 9-27 CHI, LAC 12-20 TB, SF 33-23 NYG, WAS 20-27 TEN"
+wk14_sunearly_classic_opt_actual,"OPT-WK14-MAIN-1 proj 175.48 actual 104.70 (boxed only; no box line / late-window game not final: Bo Nix, Trey McBride)"
+wk14_sunearly_classic_hindsight,208.22 on $59900: QB Brock Purdy 32.32; RB1 Christian McCaffrey 22.3; RB2 Bucky Irving 19.3; WR1 Carnell Tate 30.7; WR2 Rome Odunze 30.4; WR3 Matthew Golden 25.6; TE Isaiah Likely 15.2; FLEX Keenan Allen 19.4; DEF Cleveland Browns 13.0
+wk14_sunearly_our_mae,4.028
+wk14_sunearly_fd_mae,4.176
+wk14_sunearly_beat_fd_pct,49.7%
+wk14_sunearly_n,173
+wk14_sunearly_n_excluded,180

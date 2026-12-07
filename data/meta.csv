@@ -1,5 +1,5 @@
 key,value
-title,"Week 14 Sunday Late PRE-LOCK Board (LIVE FD #137393, pull Sun 11:47 AM ET) • 4pm inactives zeroed • KC@LAR GRADED • MNF ESTIMATED"
+title,"Week 14 Sunday Main FULLY GRADED Board (LIVE FD #137393) • 1PM + 4PM final, OPT-WK14-MAIN-1 139.02 actual vs 175.48 proj • SNF HOU@PIT locked/pending • MNF ESTIMATED"
 active_week,14
 slate_id,WK14-SUN-MAIN-137393
 contest_name,"Week 14 Sunday Main Classic Board LATE PRE-LOCK (Featured Optimal OPT-WK14-MAIN-1: 175.48 v9 pts • $60,000 • LIVE FD Classic #137393 salaries, Sun Dec 6 11:47 AM ET)"
@@ -7,8 +7,8 @@ lock_time,"Sun Main 1:00 PM locked 12:28 PM ET • 4:05/4:25 PM late lock Sun De
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Dec 6, 2026 7:33 PM ET (Build 20261206-193338 - SNF PRE-LOCK HOU@PIT re-run on LIVE FanDuel Showdown #137587 salaries (fd-manager slate pull 7:04 PM ET; baseline.py w/ current weights.json); zeroed: Kayshon Boutte (WR HOU, O); Eli Heidenreich (RB PIT, O); Graham Mertz (QB HOU, IR); Ben Skowronek (WR PIT, IR); Jaylin Noel (WR HOU, IR); Nikko Remigio (WR HOU, O); Cole Burgess (WR PIT, IR); Kaden Wetjen (WR PIT, O); Jack Driscoll (TE PIT, IR); British Brooks (RB HOU, IR); Drew Allar (QB PIT, O); Jayden Higgins (WR HOU, IR); OPT-WK14-SNF-1 107.19 pts $59,000 MVP Nico Collins; Main row 1 unchanged; historic/accuracy CSVs untouched; supersedes 11:47 AM ET pull in build 20261206-092113)"
-build_id,20261206-193338
+generated_at,"Sun Dec 6, 2026 8:00 PM ET (Build 20261206-200038 • Post-Sunday-Late grade: MIA 10-41 DEN, PHI 38-39 ARI, BUF 24-26 NE, CAR 17-30 MIN; ESPN 401873103/104/105/106 via fdscore.py; 100 boxed / 108 no-box-line excluded; pregame rows copied exactly; SNF HOU@PIT and MNF DAL@SEA rows preserved, ungraded; historic append only)"
+build_id,20261206-200038
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 14 Sunday 1PM GRADED: Main OPT-WK14-MAIN-1 104.70 (1PM boxed only) vs 175.48 proj; MAE ours 4.028 vs FD 4.176; 4PM games next
+headline_status,Week 14 Sunday Main FULLY GRADED: OPT-WK14-MAIN-1 139.02 actual vs 175.48 proj (hindsight 241.12); full-Main MAE ours 4.050 vs FD 4.317; SNF HOU@PIT next
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -490,10 +490,10 @@ wk14_kclar_fd_mae,3.517
 wk14_kclar_beat_fd_pct,61.5%
 wk14_kclar_n,26
 wk14_kclar_n_excluded,35
-wk14_todate_our_mae,3.894
-wk14_todate_fd_mae,4.090
-wk14_todate_beat_fd_pct,51.3%
-wk14_todate_n_graded,199
+wk14_todate_our_mae,3.959
+wk14_todate_fd_mae,4.248
+wk14_todate_beat_fd_pct,53.5%
+wk14_todate_n_graded,299
 wk14_salary_source_detail,"LIVE FD Classic #137393 Sunday Main (561 players, 11 games, pull Sun Dec 6 11:47 AM ET) + LIVE FD Showdown #137587 HOU@PIT (55 players, pull Sun Dec 6 11:47 AM ET); TNF KC@LAR LIVE Showdown #137384 (graded); MNF DAL@SEA remains Tuesday-seed ESTIMATED (Showdown not posted)"
 wk14_fdmanager_stack_reference,"fd-manager stack-constrained (optimize.py: weights.json max_per_team/stack_qb_with_min_receivers) OPT-WK14-MAIN-1 174.90 / $59,900 (reference only; not featured): Cam Ward + Bucky Irving + Tony Pollard + Chris Olave + Matthew Golden + Drake London + Trey McBride + Carnell Tate + Tennessee Titans"
 wk14_main_slate_id,137393
@@ -523,3 +523,15 @@ wk14_sunearly_beat_fd_pct,49.7%
 wk14_sunearly_n,173
 wk14_sunearly_n_excluded,180
 wk14_snf_lock_inactives,"Official ESPN 401873107 injury report Out (posted 6:56-7:04 PM ET) + FD O/IR/NA. Zeroed: Kayshon Boutte (WR HOU, O); Eli Heidenreich (RB PIT, O); Graham Mertz (QB HOU, IR); Ben Skowronek (WR PIT, IR); Jaylin Noel (WR HOU, IR); Nikko Remigio (WR HOU, O); Cole Burgess (WR PIT, IR); Kaden Wetjen (WR PIT, O); Jack Driscoll (TE PIT, IR); British Brooks (RB HOU, IR); Drew Allar (QB PIT, O); Jayden Higgins (WR HOU, IR). Not on live slate: Jack Sawyer (PIT), Esezi Otomewo (PIT), Braden Smith (HOU), Wyatt Teller (HOU), Blake Fisher (HOU), Jake Hansen (HOU)"
+wk14_sunlate_final,"MIA 10-41 DEN, PHI 38-39 ARI, BUF 24-26 NE, CAR 17-30 MIN"
+wk14_sunlate_classic_opt_actual,OPT-WK14-MAIN-1 proj 175.48 actual 139.02 (full Main 1PM+4PM; all 9 starters boxed)
+wk14_sunlate_classic_hindsight,241.12 on $57600: QB Brock Purdy 32.32; RB1 Saquon Barkley 26.3; RB2 Tyler Allgeier 24.3; WR1 Justin Jefferson 37.4; WR2 Carnell Tate 30.7; WR3 Pat Bryant 30.5; TE Isaiah Likely 15.2; FLEX Rome Odunze 30.4; DEF Chicago Bears 14.0
+wk14_sunlate_our_mae,4.087
+wk14_sunlate_fd_mae,4.561
+wk14_sunlate_beat_fd_pct,58.0%
+wk14_sunlate_n,100
+wk14_sunlate_n_excluded,108
+wk14_fullmain_our_mae,4.050
+wk14_fullmain_fd_mae,4.317
+wk14_fullmain_beat_fd_pct,52.7%
+wk14_fullmain_n,273

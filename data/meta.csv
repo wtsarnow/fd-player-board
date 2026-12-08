@@ -1,14 +1,14 @@
 key,value
-title,Week 14 Monday Night Football Board (DAL@SEA Mon Dec 7 8:15 PM ET) • LIVE FD Showdown #137684 • TNF/Sunday/SNF graded
+title,Week 14 Monday Night Football Board (DAL@SEA Mon Dec 7 8:15 PM ET) • PRE-LOCK • LIVE FD Showdown #137684 • TNF/Sunday/SNF graded
 active_week,14
 slate_id,WK14-MNF-137684
-contest_name,"Week 14 MNF DAL@SEA Showdown Board (Featured Optimal OPT-WK14-MNF-1: 134.08 v9 pts • $60,000 • MVP Jaxon Smith-Njigba • LIVE FD Showdown #137684)"
+contest_name,"Week 14 MNF DAL@SEA Showdown Board (Featured Optimal OPT-WK14-MNF-1: 134.08 v9 pts • $60,000 • MVP Jaxon Smith-Njigba • LIVE FD Showdown #137684 • PRE-LOCK)"
 lock_time,"MNF DAL@SEA Mon Dec 7 8:15 PM ET (TNF KC@LAR, Sunday Main, and SNF HOU@PIT graded)"
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Mon Dec 7, 2026 9:09 AM ET (Build 20261207-090949 • Mon MNF morning prep: deterministic DAL@SEA baseline.py + PuLP Showdown ILP; salaries LIVE FD Showdown #137684 (55 players, morning 09:06 ET pull, contest 137684-281923928), FLEX, MVP 1.5x by ILP; official O/IR/D -> 0 (Malik Davis (IR), Tyler Goodson (IR), Princeton Fant (IR), Jake Ferguson (O), KaVontae Turpin (O), Jonathan Mingo (O), Drew Lock (IR), Jadarian Price (O), George Holani (IR), Robbie Ouzts (IR), Elijah Arroyo (IR), Jake Bobo (IR)); Q left ACTIVE: none; nflverse refreshed 09:06 ET (total 51.5, SEA -6.5, implied SEA 29.0 / DAL 22.5); historic/accuracy rows byte-preserved; TNF/Sunday/SNF rows unchanged; morning prep, not a pre-lock)"
-build_id,20261207-090949
+generated_at,"Mon Dec 7, 2026 7:49 PM ET (Build 20261207-194929 • Mon MNF PRE-LOCK DAL@SEA: deterministic PuLP Showdown ILP re-solved on LIVE FD Showdown #137684; 5:57 PM ET salary pull byte-identical to morning 09:06 ET pull; official inactives applied. On-slate official inactives already 0: KaVontae Turpin (WR DAL, status O, proj 0); Jonathan Mingo (WR DAL, status O, proj 0); Jake Ferguson (TE DAL, status O, proj 0); Jadarian Price (RB SEA, status O, proj 0); Nick Mullens (QB SEA, status ACTIVE, proj 0). Newly zeroed: none newly zeroed (all official inactives on the slate were already 0). Official inactives not on FD slate: Devin Moore (DAL); Jaishawn Barham (DAL); Elijah Klein (DAL); Abraham Lucas (SEA); Anthony Bradford (SEA); Chase Lundt (SEA); Jarran Reed (SEA). OPT-WK14-MNF-1 134.08 pts $60,000 MVP Jaxon Smith-Njigba; pre-game our_proj/fd_proj for DAL@SEA snapshotted; historic/accuracy CSVs byte-preserved; TNF/Sunday/SNF rows unchanged; weights.json unchanged)"
+build_id,20261207-194929
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -48,24 +48,24 @@ wk10_all_games_optimal_pts,176.70
 wk10_salary_source,LIVE FD Classic #136184 (11 Sun games)
 wk10_player_count,770
 wk10_game_count,15
-pregame_snapshot_build,20261206-193338
-pregame_snapshot_provenance,Sun Dec 6 SNF pre-lock build 20261206-193338: HOU@PIT our_proj/fd_proj locked before kickoff from LIVE FD Showdown #137587 (replaces seed build 20261206-153849); earlier late lock 20261206-153849; MNF unlocked.
+pregame_snapshot_build,20261207-194929
+pregame_snapshot_provenance,Mon Dec 7 MNF pre-lock build 20261207-194929: DAL@SEA our_proj/fd_proj locked before 8:15 PM ET kickoff from LIVE FD Showdown #137684 (5:57 PM ET pull identical to 09:06 AM ET pull). Prior snapshot pointer was SNF pre-lock 20261206-193338. Snapshot copy: /workspace/fd-player-board-backups/data-20261207-194639-pre-mnf-prelock/dal_sea_pregame_snapshot.csv
 model_limitations,"Sunday PRE-LOCK uses LIVE FD Classic #137393 salaries (Sun Dec 6 11:47 AM ET) and LIVE FD Showdown #137587 HOU@PIT (Sun Dec 6 11:47 AM ET), baseline.py output with current frozen weights.json (md5 df1941fd2c998632b8608fd4b634d17e); FD O/IR/D zeroed (Main O: Tee Higgins (CIN WR), Parker Washington (JAX WR), Tyler Shough (NO QB), Bhayshul Tuten (JAX RB), Cam Skattebo (NYG RB), Carson Beck (ARI QB), Jack Strand (ATL QB), Deebo Samuel Sr. (SF WR), Taylen Green (CLE QB), Jake Browning (LAC QB), Drake Maye (NE QB), Kurtis Rourke (SF QB), Easton Stick (TB QB), Athan Kaliakmanis (WAS QB), Bam Knight (ARI RB), Antonio Williams (WAS WR), Colston Loveland (CHI TE), Jahan Dotson (ATL WR), Dallas Goedert (PHI TE), Brenton Strange (JAX TE), Kimani Vidal (LAC RB), Theo Johnson (NYG TE), Derius Davis (LAC WR), Jared Wayne (MIA WR), Luke McCaffrey (WAS WR), Malachi Corley (CLE WR), Jimmy Horn Jr. (CLE WR), Robert Henry Jr. (WAS RB)); plus roster-status gate zeroes. Q-tagged players are kept live; FanDuel inactives post ~90 min before kickoff, pre-lock reflects the 11:47 AM ET FD pull (official ESPN inactives feed not yet populated at build time). MNF DAL@SEA rows and the DAL@SEA Showdown optimal remain Tuesday-seed ESTIMATED salaries (Showdown not posted). TNF KC@LAR pregame rows preserved/locked. Featured OPT-WK14-MAIN-1 is the pure max-points PuLP ILP (no stacking/team caps); fd-manager stack-constrained (optimize.py: weights.json max_per_team/stack_qb_with_min_receivers) OPT-WK14-MAIN-1 174.90 / $59,900 (reference only; not featured): Cam Ward + Bucky Irving + Tony Pollard + Chris Olave + Matthew Golden + Drake London + Trey McBride + Carnell Tate + Tennessee Titans. ALL_GAMES optimal uses verified live Classic Main salaries only. fd_proj is live-slate FPPG (not a FanDuel vendor forecast). Auto-tune FROZEN."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 14 MNF DAL@SEA morning prep on LIVE FD Showdown #137684; OPT-WK14-MNF-1 134.08 pts $60,000 MVP Jaxon Smith-Njigba; TNF/Sunday/SNF graded; not a pre-lock"
+headline_status,"Week 14 MNF DAL@SEA PRE-LOCK on LIVE FD Showdown #137684; OPT-WK14-MNF-1 134.08 pts $60,000 MVP Jaxon Smith-Njigba; official inactives applied; TNF/Sunday/SNF graded"
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
-publish_status,LOCAL DRAFT pending GitHub data/*.csv publish
+publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
 wk10_historical_synthetic_proxy_mae,4.01
 afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401873046/049/047/048). SNF TB@CHI FINAL CHI 27-24 (ESPN 401873050). MNF BUF@MIN FINAL BUF 23-6 (ESPN 401873051) graded this run.
 early_draft_preserved,Unpublished early draft build 20261108-170406 and afternoon draft build 20261108-200626 historic bytes preserved as prefix; SNF append-only
 snf_final,"TB@CHI FINAL CHI 27, TB 24 (ESPN 401873050); graded with Friday Classic-price forecasts only; provisional 136321-review baseline/mock NOT used"
 snf_stale_seed_lineup_note,"Friday OPT-WK10-SNF-1 seed (Classic salaries, NOT live Showdown) MVP Caleb Williams + Swift/Irving/Burden III/Mayfield/Odunze scored 95.66 Showdown pts (MVP 1.5x). STALE Friday Classic-price seed — NOT a valid pre-lock."
-salary_source,"LIVE FD Showdown #137684 (55 players, morning 09:06 ET pull, contest 137684-281923928)"
+salary_source,"LIVE FD Showdown #137684 (55 players; 5:57 PM ET pull byte-identical to 9:06 AM ET pull, md5 e44893aaf11b3f6c445b60aa6efc8a1d, contest 137684-281923928)"
 player_count,733
 featured_optimal_id,OPT-WK14-MNF-1
 featured_optimal_pts,134.08
@@ -509,7 +509,7 @@ wk14_snf_featured_optimal_id,OPT-WK14-SNF-1
 wk14_snf_featured_optimal_pts,107.19
 wk14_snf_featured_optimal_salary,59000
 wk14_snf_zeroed_O,"Kayshon Boutte (HOU WR), Nikko Remigio (HOU WR)"
-wk14_mnf_salary_source,"LIVE FD Showdown #137684 (55 players, morning 09:06 ET pull, contest 137684-281923928)"
+wk14_mnf_salary_source,"LIVE FD Showdown #137684 (55 players; 5:57 PM ET pull byte-identical to 9:06 AM ET pull, md5 e44893aaf11b3f6c445b60aa6efc8a1d, contest 137684-281923928)"
 wk14_late_optimal_id,OPT-WK14-LATE-1
 wk14_late_optimal_pts,154.73
 wk14_late_optimal_salary,60000
@@ -549,3 +549,4 @@ wk14_snf_no_box_line_policy,"28 SNF snapshot players with no ESPN box line exclu
 wk14_mnf_featured_optimal_id,OPT-WK14-MNF-1
 wk14_mnf_featured_optimal_pts,134.08
 wk14_mnf_featured_optimal_salary,60000
+wk14_mnf_lock_inactives,"Official inactives (NFL.com; Dallas Cowboys PR 6:47 PM ET; Seahawks inactives graphic, Mon Dec 7 2026). DAL: KaVontae Turpin (WR), Jonathan Mingo (WR), Devin Moore (CB), Jaishawn Barham (LB), Elijah Klein (G), Jake Ferguson (TE). SEA: Jadarian Price (RB), Nick Mullens (QB), Abraham Lucas (T), Anthony Bradford (G), Chase Lundt (T), Jarran Reed (DE). On slate already zero: KaVontae Turpin (WR DAL, status O, proj 0); Jonathan Mingo (WR DAL, status O, proj 0); Jake Ferguson (TE DAL, status O, proj 0); Jadarian Price (RB SEA, status O, proj 0); Nick Mullens (QB SEA, status ACTIVE, proj 0). Newly zeroed this lock: none newly zeroed (all official inactives on the slate were already 0). Not on live slate: Devin Moore (DAL); Jaishawn Barham (DAL); Elijah Klein (DAL); Abraham Lucas (SEA); Anthony Bradford (SEA); Chase Lundt (SEA); Jarran Reed (SEA)."

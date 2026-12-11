@@ -1,14 +1,14 @@
 key,value
-title,Week 15 Thursday Night Football Board (MIN@NE Thu Dec 10 8:15 PM ET) • PRE-LOCK • ESTIMATED salaries
+title,Week 15 Thursday Night Football Board (MIN@NE Thu Dec 10 8:15 PM ET) - PRE-LOCK - VERIFIED FD Showdown #137700 salaries
 active_week,15
-slate_id,WK15-TNF-ESTIMATED
-contest_name,"Week 15 TNF MIN@NE Showdown Board (Featured Optimal OPT-WK15-TNF-1: 78.89 v9 pts • $43,700 • MVP Kirk Cousins • PRE-LOCK • ESTIMATED salaries)"
-lock_time,TNF MIN@NE Thu Dec 10 8:15 PM ET (PRE-LOCK; salaries ESTIMATED)
+slate_id,137700
+contest_name,"Week 15 TNF MIN@NE Showdown Board (Featured Optimal OPT-WK15-TNF-1: 88.54 v9 pts - $59,600 - MVP T.J. Hockenson - PRE-LOCK - VERIFIED FD Showdown #137700)"
+lock_time,TNF MIN@NE Thu Dec 10 8:15 PM ET (PRE-LOCK; VERIFIED FD Showdown #137700 salaries)
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Thu Dec 10, 2026 5:22 PM ET (Build 20261210-172227 • Thu TNF PRE-LOCK MIN@NE: baseline.py re-run on same board (baseline md5 24e2e94b4253 -> 24e2e94b4253), nflverse injuries/rosters re-checked (week 14), ESPN injury feed cross-checked; PuLP Showdown ILP re-solved; OPT-WK15-TNF-1 78.89 pts $43,700 MVP Kirk Cousins; official inactives: none posted yet (official inactives post ~90 min before kickoff, ~6:45 PM ET); ESTIMATED Classic salaries; pre-game our_proj/fd_proj for MIN@NE snapshotted; historic/accuracy CSVs byte-preserved; weights.json unchanged)"
-build_id,20261210-172227
+generated_at,"Thu Dec 10, 2026 7:00 PM ET (Build 20261210-190048 - Thu TNF PRE-LOCK MIN@NE on VERIFIED FD Showdown #137700: deterministic baseline/137700.csv (reproduced byte-identically); pool = 55 live Showdown players; dropped not-on-slate: Jauan Jennings; added: Will Reichard; Andy Borregales; Cody White; Dayton Wade; fd_proj = FD FPPG from live list; zeroed O/IR/D: A.J. Brown (IR), Demond Claiborne (IR), Josh Oliver (IR), Julian Hill (IR), Myles Montgomery (IR), TreVeyon Henderson (IR), Carson Wentz (O), Drake Maye (O), Max Brosmer (O), Myles Price (O), Tanner Conner (O); OPT-WK15-TNF-1 88.54 pts $59,600 MVP T.J. Hockenson; fd-manager OPT-1 listed 88.54 pts $59,600 MVP T.J. Hockenson; our board projection for it 88.55; added as non-featured row 3 of lineups.csv; same players+MVP as our max-points lineup: True; historic/accuracy CSVs byte-preserved; weights.json unchanged)"
+build_id,20261210-190048
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -48,15 +48,15 @@ wk10_all_games_optimal_pts,176.70
 wk10_salary_source,LIVE FD Classic #136184 (11 Sun games)
 wk10_player_count,770
 wk10_game_count,15
-pregame_snapshot_build,20261210-172227
-pregame_snapshot_provenance,Thu Dec 10 TNF pre-lock build 20261210-172227: MIN@NE our_proj/fd_proj locked before 8:15 PM ET kickoff on ESTIMATED Classic salaries (no verified live Showdown export). Prior snapshot pointer was MNF pre-lock 20261207-194929. Snapshot copy: /workspace/fd-player-board-backups/data-20261210-172227-pre-tnf-prelock/min_ne_pregame_snapshot.csv
-model_limitations,"TNF MIN@NE uses ESTIMATED Classic salaries (last live FanDuel Classic list; no official Showdown players-list export) and a this-morning baseline with official nflverse week-14 injury reports plus roster RES->IR. O: Drake Maye (O), Myles Price (O). IR: A.J. Brown, Demond Claiborne, Josh Oliver, Julian Hill, Myles Montgomery, TreVeyon Henderson. Q left ACTIVE: none. QB starter gate from nflverse depth charts. fd_proj is a synthetic proxy, NOT a FanDuel vendor forecast. PRE-LOCK snapshot Thu Dec 10, 2026 5:22 PM ET; ESTIMATED salaries; official inactives not yet posted."
+pregame_snapshot_build,20261210-190048
+pregame_snapshot_provenance,Thu Dec 10 TNF pre-lock build 20261210-190048: MIN@NE our_proj/fd_proj locked before 8:15 PM ET kickoff on VERIFIED FanDuel Showdown #137700 salaries. Prior snapshot pointer was 20261210-172227 (ESTIMATED salaries). Snapshot copy: /workspace/fd-player-board-backups/data-20261210-190048-pre-tnf-prelock-137700/min_ne_pregame_snapshot.csv
+model_limitations,"TNF MIN@NE uses VERIFIED FanDuel Showdown #137700 salaries (live list 5:20 PM ET) and the deterministic baseline/137700.csv computed on those salaries with official nflverse week-14 injury reports plus roster RES->IR. O: Drake Maye (O), Myles Price (O). IR: A.J. Brown, Demond Claiborne, Josh Oliver, Julian Hill, Myles Montgomery, TreVeyon Henderson. Q left ACTIVE: none. QB starter gate from nflverse depth charts. fd_proj = FanDuel FPPG from the live #137700 list (season FPPG, not a FanDuel vendor projection). PRE-LOCK snapshot 20261210-190048 (7:00 PM ET) on VERIFIED FD Showdown #137700 salaries; FD live-list O/IR tags and ESPN Out applied."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 15 TNF MIN@NE PRE-LOCK; ESTIMATED salaries; OPT-WK15-TNF-1 78.89 pts $43,700 MVP Kirk Cousins"
+headline_status,"Week 15 TNF MIN@NE PRE-LOCK; VERIFIED FD Showdown #137700; OPT-WK15-TNF-1 88.54 pts $59,600 MVP T.J. Hockenson"
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -65,11 +65,11 @@ afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401
 early_draft_preserved,Unpublished early draft build 20261108-170406 and afternoon draft build 20261108-200626 historic bytes preserved as prefix; SNF append-only
 snf_final,"TB@CHI FINAL CHI 27, TB 24 (ESPN 401873050); graded with Friday Classic-price forecasts only; provisional 136321-review baseline/mock NOT used"
 snf_stale_seed_lineup_note,"Friday OPT-WK10-SNF-1 seed (Classic salaries, NOT live Showdown) MVP Caleb Williams + Swift/Irving/Burden III/Mayfield/Odunze scored 95.66 Showdown pts (MVP 1.5x). STALE Friday Classic-price seed — NOT a valid pre-lock."
-salary_source,ESTIMATED (last verified live FanDuel Classic #137393 Sun Dec 6 salaries; no verified FanDuel Week 15 TNF Showdown export available at lock — no FanDuel auth on this box)
-player_count,52
+salary_source,"VERIFIED (FanDuel Showdown #137700 live players list, 55 players, 5:20 PM ET pull; md5 e8053687cfe66b6d87c7b1b1261d0820)"
+player_count,55
 featured_optimal_id,OPT-WK15-TNF-1
-featured_optimal_pts,78.89
-featured_optimal_salary,43700
+featured_optimal_pts,88.54
+featured_optimal_salary,59600
 mnf_final,"BUF@MIN FINAL BUF 23, MIN 6 (ESPN 401873051); graded from PRE-LOCK live Showdown #136436 snapshot 20261109-175813; CALCULATED ESPN-box actuals"
 mnf_featured_seed_lineup_note,"OPT-WK10-MNF-1 (LIVE Showdown #136436, proj 101.56, $59,800) MVP Josh Allen + Cook/DJ Moore/Addison/Hockenson/K. Coleman scored 57.89 Showdown pts (MVP 1.5x). Calculated actuals, not official FanDuel results."
 mnf_hindsight_optimal_note,"Hindsight Showdown optimal (box-matched only, MVP 1.5x salary/points, $60,000 cap) scored 89.41 on $51900: MVP James Cook III + Buffalo Bills, Josh Allen, Tyler Bass, Will Reichard, Keleki Latu."
@@ -564,9 +564,10 @@ wk14_mnf_no_box_line_policy,"30 MNF snapshot players with no ESPN box line exclu
 wk14_full_our_mae,4.180
 wk14_full_fd_mae,4.290
 wk14_full_n_graded,351
-wk15_tnf_salary_source,ESTIMATED (last verified live FanDuel Classic #137393 Sun Dec 6 salaries; no verified FanDuel Week 15 TNF Showdown export available at lock — no FanDuel auth on this box)
+wk15_tnf_salary_source,"VERIFIED (FanDuel Showdown #137700 live players list, 55 players, 5:20 PM ET pull; md5 e8053687cfe66b6d87c7b1b1261d0820)"
 wk15_tnf_featured_optimal_id,OPT-WK15-TNF-1
-wk15_tnf_featured_optimal_pts,78.89
-wk15_tnf_featured_optimal_salary,43700
-wk15_tnf_lock_inactives,"Official inactives: none posted yet (official inactives post ~90 min before kickoff, ~6:45 PM ET). Zeroed on board (nflverse week-14 report Out/IR + roster RES->IR; ESPN feed agrees): O/D: Drake Maye (O), Myles Price (O). IR: A.J. Brown, Demond Claiborne, Josh Oliver, Julian Hill, Myles Montgomery, TreVeyon Henderson. Questionable left ACTIVE."
+wk15_tnf_featured_optimal_pts,88.54
+wk15_tnf_featured_optimal_salary,59600
+wk15_tnf_lock_inactives,"Zeroed O/IR/D (FD live-list tags + ESPN injury feed): A.J. Brown (IR), Demond Claiborne (IR), Josh Oliver (IR), Julian Hill (IR), Myles Montgomery (IR), TreVeyon Henderson (IR), Carson Wentz (O), Drake Maye (O), Max Brosmer (O), Myles Price (O), Tanner Conner (O). ESPN feed Out entries for MIN/NE: Myles Price (MIN), Isaiah Rodgers (MIN), Jakobe Thomas (MIN), Andrew Van Ginkel (MIN), Carson Wentz (MIN), Max Brosmer (MIN), Drake Maye (NE)."
 wk15_tnf_lock_baseline_md5,24e2e94b42533504ba65a868bae710a4
+wk15_tnf_fdmanager_opt1,"fd-manager OPT-1 listed 88.54 pts $59,600 MVP T.J. Hockenson; our board projection for it 88.55; added as non-featured row 3 of lineups.csv; same players+MVP as our max-points lineup: True"

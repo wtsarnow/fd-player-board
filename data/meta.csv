@@ -1,5 +1,5 @@
 key,value
-title,Week 15 Thursday Night Football Board (MIN@NE Thu Dec 10 8:15 PM ET) - PRE-LOCK - VERIFIED FD Showdown #137700 salaries
+title,Week 15 Thursday Night Football Board (MIN@NE Thu Dec 10) • POST-TNF GRADED • Final MIN 10-NE 9 • OPT-WK15-TNF-1 52.69 actual vs 88.54 proj • LIVE FD Showdown #137700
 active_week,15
 slate_id,137700
 contest_name,"Week 15 TNF MIN@NE Showdown Board (Featured Optimal OPT-WK15-TNF-1: 88.54 v9 pts - $59,600 - MVP T.J. Hockenson - PRE-LOCK - VERIFIED FD Showdown #137700)"
@@ -7,8 +7,8 @@ lock_time,TNF MIN@NE Thu Dec 10 8:15 PM ET (PRE-LOCK; VERIFIED FD Showdown #1377
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Thu Dec 10, 2026 7:00 PM ET (Build 20261210-190048 - Thu TNF PRE-LOCK MIN@NE on VERIFIED FD Showdown #137700: deterministic baseline/137700.csv (reproduced byte-identically); pool = 55 live Showdown players; dropped not-on-slate: Jauan Jennings; added: Will Reichard; Andy Borregales; Cody White; Dayton Wade; fd_proj = FD FPPG from live list; zeroed O/IR/D: A.J. Brown (IR), Demond Claiborne (IR), Josh Oliver (IR), Julian Hill (IR), Myles Montgomery (IR), TreVeyon Henderson (IR), Carson Wentz (O), Drake Maye (O), Max Brosmer (O), Myles Price (O), Tanner Conner (O); OPT-WK15-TNF-1 88.54 pts $59,600 MVP T.J. Hockenson; fd-manager OPT-1 listed 88.54 pts $59,600 MVP T.J. Hockenson; our board projection for it 88.55; added as non-featured row 3 of lineups.csv; same players+MVP as our max-points lineup: True; historic/accuracy CSVs byte-preserved; weights.json unchanged)"
-build_id,20261210-190048
+generated_at,"Fri Dec 11, 2026 12:42 AM ET (Build 20261211-004202 • Post-TNF grade: MIN 10-NE 9; ESPN 401873109 via fdscore.py; 26 boxed / 29 no-box-line excluded; pregame rows copied exactly; historic append only; week=15 tag; Wk14 week=13 labels and accuracy_*.csv untouched; data/meta.csv direct update)"
+build_id,20261211-004202
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 15 TNF MIN@NE PRE-LOCK; VERIFIED FD Showdown #137700; OPT-WK15-TNF-1 88.54 pts $59,600 MVP T.J. Hockenson"
+headline_status,Week 15 TNF MIN@NE GRADED: MIN 10-NE 9. Featured OPT-WK15-TNF-1 52.69 actual vs 88.54 proj (hindsight 71.50). TNF MAE ours 3.139 vs FD 3.132 (n=26).
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -571,3 +571,18 @@ wk15_tnf_featured_optimal_salary,59600
 wk15_tnf_lock_inactives,"Zeroed O/IR/D (FD live-list tags + ESPN injury feed): A.J. Brown (IR), Demond Claiborne (IR), Josh Oliver (IR), Julian Hill (IR), Myles Montgomery (IR), TreVeyon Henderson (IR), Carson Wentz (O), Drake Maye (O), Max Brosmer (O), Myles Price (O), Tanner Conner (O). ESPN feed Out entries for MIN/NE: Myles Price (MIN), Isaiah Rodgers (MIN), Jakobe Thomas (MIN), Andrew Van Ginkel (MIN), Carson Wentz (MIN), Max Brosmer (MIN), Drake Maye (NE)."
 wk15_tnf_lock_baseline_md5,24e2e94b42533504ba65a868bae710a4
 wk15_tnf_fdmanager_opt1,"fd-manager OPT-1 listed 88.54 pts $59,600 MVP T.J. Hockenson; our board projection for it 88.55; added as non-featured row 3 of lineups.csv; same players+MVP as our max-points lineup: True"
+wk15_tnf_final,"MIN 10, NE 9 (ESPN 401873109)"
+wk15_tnf_showdown_opt,OPT-WK15-TNF-1 proj 88.54 actual 52.69 hindsight 71.50 on $54500: MVP Andy Borregales 18.0; FLEX1 New England Patriots 12.0; FLEX2 Justin Jefferson 11.8; FLEX3 Minnesota Vikings 11.0; FLEX4 Jordan Mason 10.5; FLEX5 Aaron Jones Sr. 8.2
+wk15_tnf_featured_optimal_actual,52.69
+wk15_tnf_our_mae,3.139
+wk15_tnf_fd_mae,3.132
+wk15_tnf_our_rho,0.7009
+wk15_tnf_fd_rho,0.6506
+wk15_tnf_beat_fd_pct,57.7%
+wk15_tnf_n,26
+wk15_tnf_n_excluded,29
+wk15_tnf_no_box_line_policy,"29 TNF snapshot players with no ESPN box line excluded, NOT zeroed. Excluded: Eli Raridon (NE TE, ACTIVE); Gavin Bartholomew (MIN TE, ACTIVE); Kyle Williams (NE WR, ACTIVE); Max Bredeson (MIN RB, ACTIVE); Jeshaun Jones (MIN WR, ACTIVE); D'Wayne Eskridge (MIN WR, ACTIVE); Andrew DePaola (MIN TE, ACTIVE); Kyler Murray (MIN QB, ACTIVE); Behren Morton (NE QB, ACTIVE); Myles Price (MIN WR, O); Odell Beckham Jr. (MIN WR, ACTIVE); Dayton Wade (MIN WR, ACTIVE); Ryan Miller (NE TE, ACTIVE); A.J. Brown (NE WR, IR); Josh Oliver (MIN TE, IR); Myles Montgomery (NE RB, IR); Kyle Dixon (NE WR, ACTIVE); Carson Wentz (MIN QB, O); TreVeyon Henderson (NE RB, IR); Tanner Conner (NE TE, O); Max Brosmer (MIN QB, O); Demond Claiborne (MIN RB, IR); Chandler Brayboy (NE WR, ACTIVE); Terrell Jennings (NE RB, ACTIVE); Damon Bankston (MIN RB, ACTIVE); Julian Hill (NE TE, IR); Tanner Arkin (NE TE, ACTIVE); Devin Culp (MIN TE, ACTIVE); Drake Maye (NE QB, O)"
+wk15_todate_our_mae,3.139
+wk15_todate_fd_mae,3.132
+wk15_todate_beat_fd_pct,57.7%
+wk15_todate_n_graded,26

@@ -58,7 +58,7 @@ no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line exclud
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
 headline_status,"Week 15 Sunday Main PRE-LOCK; OPT-WK15-MAIN-1 180.83/$60,000 on LIVE #137707 (FD pull Sun Dec 13 11:35 AM ET), official inactives zeroed; SNF OPT-WK15-SNF-1 118.09/$59,800 MVP Josh Allen (not yet pre-locked); MNF PIT@JAX not posted; Q players kept live • Late window PRE-LOCKED Sun Dec 13, 2026 3:08 PM ET: OPT-WK15-LATE-1 154.47/$59,600 • Late window PRE-LOCKED Sun Dec 13, 2026 3:18 PM ET: OPT-WK15-LATE-1 154.19/$59,600"
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
-publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
+publish_status,"PUBLISHED to GitHub main (data commit 95c58bb, build 20261213-151806); republished at 4:09 PM ET to retrigger a stuck Pages deploy"
 wk10_our_mae,3.671
 wk10_historical_synthetic_proxy_mae,4.01
 afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401873046/049/047/048). SNF TB@CHI FINAL CHI 27-24 (ESPN 401873050). MNF BUF@MIN FINAL BUF 23-6 (ESPN 401873051) graded this run.

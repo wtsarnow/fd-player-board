@@ -1,14 +1,14 @@
 key,value
-title,"Week 15 Sunday Main Board (LIVE FD #137707, morning prep pull Fri Dec 11 9:02 AM ET) • MIN@NE GRADED • MNF not posted"
+title,"Week 15 Sunday Main Board (LIVE FD #137707, PRE-LOCK Sun Dec 13 11:36 AM ET) • MIN@NE GRADED • MNF not posted"
 active_week,15
 slate_id,WK15-SUN-MAIN-137707
-contest_name,"Week 15 Sunday Main Classic Board MORNING PREP (Featured Optimal OPT-WK15-MAIN-1: 181.40 v9 pts • $59,900 • VERIFIED LIVE FD Classic #137707 salaries, Fri Dec 11 9:02 AM ET)"
-lock_time,Sun Main 1:00/4:05/4:25 PM ET Dec 13 (pre-lock ~12:20 PM ET) • SNF BUF@GB 8:20 PM ET • MNF PIT@JAX Mon Dec 14 8:15 PM ET (TNF MIN@NE graded)
+contest_name,"Week 15 Sunday Main Classic Board PRE-LOCK (Featured Optimal OPT-WK15-MAIN-1: 180.83 v9 pts • $60,000 • VERIFIED LIVE FD Classic #137707 salaries, Sun Dec 13 11:35 AM ET)"
+lock_time,Sun Main 1:00 PM ET Dec 13 PRE-LOCKED (build 20261213-114636) • 4:05/4:25 PM ET re-lock ~3:30 PM • SNF BUF@GB 8:20 PM ET re-lock ~7:30 PM • MNF PIT@JAX Mon Dec 14 8:15 PM ET (TNF MIN@NE graded)
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Fri Dec 11, 2026 9:10 AM ET (Build 20261211-091046 • Friday MORNING PREP (not pre-lock): fd-manager live pulls Fri Dec 11 9:02 AM ET for Classic #137707/#137738/#137739 + Showdown #137811; baseline.py w/ frozen weights.json (md5 df1941fd2c998632b8608fd4b634d17e); OPT-WK15-MAIN-1 181.40 pts $59,900 pure max-points PuLP ILP; OPT-WK15-SNF-1 118.01 pts $59,900 MVP Matthew Golden; TNF rows unchanged; historic/accuracy CSVs untouched; auto-tune FROZEN; local commit only)"
-build_id,20261211-091046
+generated_at,"Sun Dec 13, 2026 11:46 AM ET (Build 20261213-114636 • Sunday 1:00 PM ET PRE-LOCK: FD lists Sun Dec 13 11:35 AM ET (#137707) / Sun Dec 13 11:36 AM ET (#137738); late/SNF inputs Sun Dec 13 8:56 AM ET/Sun Dec 13 8:55 AM ET; baseline.py w/ frozen weights.json (md5 df1941fd2c998632b8608fd4b634d17e); OPT-WK15-MAIN-1 180.83 pts $60,000 pure max-points PuLP ILP; OPT-WK15-SNF-1 118.09 pts $59,800 MVP Josh Allen; TNF rows unchanged; historic/accuracy CSVs untouched; auto-tune FROZEN; local commit only)"
+build_id,20261213-114636
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -48,15 +48,15 @@ wk10_all_games_optimal_pts,176.70
 wk10_salary_source,LIVE FD Classic #136184 (11 Sun games)
 wk10_player_count,770
 wk10_game_count,15
-pregame_snapshot_build,20261210-190048
-pregame_snapshot_provenance,Thu Dec 10 TNF pre-lock build 20261210-190048: MIN@NE our_proj/fd_proj locked before 8:15 PM ET kickoff on VERIFIED FanDuel Showdown #137700 salaries. Prior snapshot pointer was 20261210-172227 (ESTIMATED salaries). Snapshot copy: /workspace/fd-player-board-backups/data-20261210-190048-pre-tnf-prelock-137700/min_ne_pregame_snapshot.csv
-model_limitations,"Sunday MORNING PREP (not pre-lock) uses VERIFIED LIVE FD Classic #137707 salaries (Fri Dec 11 9:02 AM ET) and LIVE FD Showdown #137811 BUF@GB, baseline.py output with current frozen weights.json (md5 df1941fd2c998632b8608fd4b634d17e); FD O/IR/D zeroed (Main O: Tyler Shough (NO QB), Antonio Williams (WAS WR), Colston Loveland (CHI TE), Barion Brown (NO WR); D: Kimani Vidal (LAC RB); IR=85). Q-tagged players are kept live (42 on Main); inactives post ~90 min before kickoff, so expect changes at the Sunday pre-locks. MNF PIT@JAX is not posted in the FanDuel lobby yet (no MNF rows). TNF MIN@NE rows are preserved/graded. Featured OPT-WK15-MAIN-1 is the pure max-points PuLP ILP (no stacking/team caps); fd-manager stack-constrained top-1 lineup (its file label OPT-WK15-MAIN-1) 180.68 / $59,900 (optimize.py; reference only, not featured): Fernando Mendoza + Chuba Hubbard + D'Andre Swift + Chris Olave + DeVonta Smith + Carnell Tate + Brock Bowers + Ashton Jeanty + Carolina Panthers. Early-Only/Late-Only optimals use their own slate baselines. fd_proj is live-slate FPPG (not a FanDuel vendor forecast). Auto-tune FROZEN."
+pregame_snapshot_build,20261213-114636
+pregame_snapshot_provenance,"Sun Dec 13 pre-Main lock build 20261213-114636: 1:00 PM ET games (ATL@CLE, CHI@MIA, DEN@NYJ, HOU@WAS, IND@PHI, KC@CIN, NO@CAR, TB@BAL, TEN@DET) our_proj/fd_proj locked before kickoff from LIVE FD Classic #137707 (Sun Dec 13 11:35 AM ET) / Early #137738 (Sun Dec 13 11:36 AM ET) with official inactives zeroed; 4:05/4:25 PM games (LAC@LV, LAR@SF, NYG@SEA) and SNF BUF@GB still unlocked (8:55-8:56 AM ET inputs, re-lock ~3:30 PM / ~7:30 PM ET); TNF MIN@NE snapshot 20261210-190048 unchanged."
+model_limitations,"Sunday 1:00 PM ET PRE-LOCK uses VERIFIED LIVE FD Classic #137707 (Sun Dec 13 11:35 AM ET) / Early #137738 (Sun Dec 13 11:36 AM ET) salaries and baseline.py output with frozen weights.json (md5 df1941fd2c998632b8608fd4b634d17e) re-run after the 11:30 AM ET inactives; zeroed Main O: Jahmyr Gibbs (DET RB), D'Andre Swift (CHI RB), Tyler Shough (NO QB), Quinshon Judkins (CLE RB), Case Keenum (CHI QB), Taylen Green (CLE QB), Athan Kaliakmanis (WAS QB), Antonio Williams (WAS WR), Colston Loveland (CHI TE), Kayshon Boutte (HOU WR), Chris Godwin Jr. (TB WR), Darren Waller (CAR TE), Dallas Goedert (PHI TE), Seth McGowan (IND RB), Kimani Vidal (LAC RB), Isaiah Bond (CLE WR), Barion Brown (NO WR), Jared Wayne (MIA WR), Tim Patrick (NYJ WR), Beaux Collins (ATL WR), Dillon Bell (CLE WR), Brevin Jordan (HOU TE), Josh Kelly (HOU WR), Will Mallory (IND TE), Charlie Jones (NYG WR), Jelani Woods (NYJ TE), Robert Henry Jr. (WAS RB); D: Ollie Gordon II (MIA RB), Rashod Bateman (BAL WR); IR=84. Q-tagged players stay live (11 on Main). FanDuel's Main list had not yet applied NA tags at 11:35 AM ET, so the Early list's NA tags plus the ESPN feed supply the official inactives. 4:05/4:25 PM games and SNF BUF@GB use 8:55-8:56 AM ET inputs until their own pre-locks. MNF PIT@JAX not posted (no MNF rows). TNF MIN@NE rows are preserved/graded. Featured OPT-WK15-MAIN-1 is the pure max-points PuLP ILP (no stacking/team caps); fd-manager reference lineup is shown but not featured. fd_proj is live-slate FPPG (not a FanDuel vendor forecast). Auto-tune FROZEN."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 15 Sunday Main MORNING PREP (not pre-lock); OPT-WK15-MAIN-1 181.40/$59,900 on LIVE #137707 (pull Fri Dec 11 9:02 AM ET); SNF OPT-WK15-SNF-1 118.01/$59,900 MVP Matthew Golden; MNF PIT@JAX not posted; Q players kept live pending Sunday inactives"
+headline_status,"Week 15 Sunday Main PRE-LOCK; OPT-WK15-MAIN-1 180.83/$60,000 on LIVE #137707 (FD pull Sun Dec 13 11:35 AM ET), official inactives zeroed; SNF OPT-WK15-SNF-1 118.09/$59,800 MVP Josh Allen (not yet pre-locked); MNF PIT@JAX not posted; Q players kept live"
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub Pages data/*.csv upload
 wk10_our_mae,3.671
@@ -65,11 +65,11 @@ afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401
 early_draft_preserved,Unpublished early draft build 20261108-170406 and afternoon draft build 20261108-200626 historic bytes preserved as prefix; SNF append-only
 snf_final,"TB@CHI FINAL CHI 27, TB 24 (ESPN 401873050); graded with Friday Classic-price forecasts only; provisional 136321-review baseline/mock NOT used"
 snf_stale_seed_lineup_note,"Friday OPT-WK10-SNF-1 seed (Classic salaries, NOT live Showdown) MVP Caleb Williams + Swift/Irving/Burden III/Mayfield/Odunze scored 95.66 Showdown pts (MVP 1.5x). STALE Friday Classic-price seed — NOT a valid pre-lock."
-salary_source,"VERIFIED LIVE FD Classic #137707 Sunday Main (621 players, 12 games) + Early-Only #137738 (464) + Late-Only #137739 (157) + Showdown #137811 BUF@GB (53 players), fd-manager pulls Fri Dec 11 9:02 AM ET; MNF PIT@JAX not posted in the FanDuel lobby (no MNF rows); TNF MIN@NE graded rows preserved"
+salary_source,"VERIFIED LIVE FD Classic #137707 Sunday Main (621 players, 12 games, FD list Sun Dec 13 11:35 AM ET) + Early-Only #137738 (464, Sun Dec 13 11:36 AM ET) + Late-Only #137739 (157, Sun Dec 13 8:56 AM ET) + Showdown #137811 BUF@GB (53 players, Sun Dec 13 8:55 AM ET); MNF PIT@JAX not posted in the FanDuel lobby (no MNF rows); TNF MIN@NE graded rows preserved"
 player_count,729
 featured_optimal_id,OPT-WK15-MAIN-1
-featured_optimal_pts,181.40
-featured_optimal_salary,59900
+featured_optimal_pts,180.83
+featured_optimal_salary,60000
 mnf_final,"BUF@MIN FINAL BUF 23, MIN 6 (ESPN 401873051); graded from PRE-LOCK live Showdown #136436 snapshot 20261109-175813; CALCULATED ESPN-box actuals"
 mnf_featured_seed_lineup_note,"OPT-WK10-MNF-1 (LIVE Showdown #136436, proj 101.56, $59,800) MVP Josh Allen + Cook/DJ Moore/Addison/Hockenson/K. Coleman scored 57.89 Showdown pts (MVP 1.5x). Calculated actuals, not official FanDuel results."
 mnf_hindsight_optimal_note,"Hindsight Showdown optimal (box-matched only, MVP 1.5x salary/points, $60,000 cap) scored 89.41 on $51900: MVP James Cook III + Buffalo Bills, Josh Allen, Tyler Bass, Will Reichard, Keleki Latu."
@@ -436,7 +436,7 @@ wk13_snf_fd_mae,2.976
 wk13_snf_beat_fd_pct,44.4%
 wk13_snf_n,27
 wk13_snf_n_excluded,23
-updated_at_et,"Fri Dec 11, 2026 9:10 AM ET"
+updated_at_et,"Sun Dec 13, 2026 11:46 AM ET"
 wk13_mnf_final,CAR 38-20 TB
 wk13_mnf_showdown_opt,OPT-WK13-MNF-1 proj 108.88 actual 163.23 hindsight 187.38 on $45450: MVP Chuba Hubbard 67.5; FLEX1 Bucky Irving 31.7; FLEX2 Jalen Coker 28.2; FLEX3 Bryce Young 23.16; FLEX4 Baker Mayfield 19.92; FLEX5 Emeka Egbuka 16.9
 wk13_mnf_featured_optimal_id,OPT-WK13-MNF-1
@@ -587,32 +587,38 @@ wk15_todate_fd_mae,3.132
 wk15_todate_beat_fd_pct,57.7%
 wk15_todate_n_graded,26
 wk15_featured_optimal_id,OPT-WK15-MAIN-1
-wk15_featured_optimal_pts,181.40
-wk15_featured_optimal_salary,59900
-wk15_all_games_optimal_pts,181.40
+wk15_featured_optimal_pts,180.83
+wk15_featured_optimal_salary,60000
+wk15_all_games_optimal_pts,180.83
 wk15_salary_source,LIVE
-wk15_salary_source_detail,"VERIFIED LIVE FD Classic #137707 Sunday Main (621 players, 12 games) + Early-Only #137738 (464) + Late-Only #137739 (157) + Showdown #137811 BUF@GB (53 players), fd-manager pulls Fri Dec 11 9:02 AM ET; MNF PIT@JAX not posted in the FanDuel lobby (no MNF rows); TNF MIN@NE graded rows preserved"
+wk15_salary_source_detail,"VERIFIED LIVE FD Classic #137707 Sunday Main (621 players, 12 games, FD list Sun Dec 13 11:35 AM ET) + Early-Only #137738 (464, Sun Dec 13 11:36 AM ET) + Late-Only #137739 (157, Sun Dec 13 8:56 AM ET) + Showdown #137811 BUF@GB (53 players, Sun Dec 13 8:55 AM ET); MNF PIT@JAX not posted in the FanDuel lobby (no MNF rows); TNF MIN@NE graded rows preserved"
 wk15_player_count,729
 wk15_game_count,14
-wk15_fdmanager_stack_reference,"fd-manager stack-constrained top-1 lineup (its file label OPT-WK15-MAIN-1) 180.68 / $59,900 (optimize.py; reference only, not featured): Fernando Mendoza + Chuba Hubbard + D'Andre Swift + Chris Olave + DeVonta Smith + Carnell Tate + Brock Bowers + Ashton Jeanty + Carolina Panthers"
+wk15_fdmanager_stack_reference,"fd-manager Main OPT-1 (lineups/137707x-opt.csv, optimize.py; reference only, not featured) 178.36 / $59,900; our board projection for it 179.10; same players as our max-points lineup: False: Carolina Panthers + Chuba Hubbard + Fernando Mendoza + Ashton Jeanty + Brock Bowers + Chris Olave + Malik Nabers + Tony Pollard + Carnell Tate"
 wk15_main_slate_id,137707
-wk15_main_pull_et,Fri Dec 11 9:02 AM ET
-wk15_main_zeroed_O,"Tyler Shough (NO QB), Antonio Williams (WAS WR), Colston Loveland (CHI TE), Barion Brown (NO WR)"
-wk15_main_zeroed_D,Kimani Vidal (LAC RB)
-wk15_main_zeroed_counts,O=4; IR=85; D=1; Q kept live=42
+wk15_main_pull_et,Sun Dec 13 11:35 AM ET
+wk15_main_zeroed_O,"Jahmyr Gibbs (DET RB), D'Andre Swift (CHI RB), Tyler Shough (NO QB), Quinshon Judkins (CLE RB), Case Keenum (CHI QB), Taylen Green (CLE QB), Athan Kaliakmanis (WAS QB), Antonio Williams (WAS WR), Colston Loveland (CHI TE), Kayshon Boutte (HOU WR), Chris Godwin Jr. (TB WR), Darren Waller (CAR TE), Dallas Goedert (PHI TE), Seth McGowan (IND RB), Kimani Vidal (LAC RB), Isaiah Bond (CLE WR), Barion Brown (NO WR), Jared Wayne (MIA WR), Tim Patrick (NYJ WR), Beaux Collins (ATL WR), Dillon Bell (CLE WR), Brevin Jordan (HOU TE), Josh Kelly (HOU WR), Will Mallory (IND TE), Charlie Jones (NYG WR), Jelani Woods (NYJ TE), Robert Henry Jr. (WAS RB)"
+wk15_main_zeroed_D,"Ollie Gordon II (MIA RB), Rashod Bateman (BAL WR)"
+wk15_main_zeroed_counts,O=27; IR=84; D=2; Q kept live=11
 wk15_early_slate_id,137738
 wk15_early_optimal_id,OPT-WK15-EARLY-1
-wk15_early_optimal_pts,177.74
-wk15_early_optimal_salary,60000
+wk15_early_optimal_pts,176.17
+wk15_early_optimal_salary,59900
 wk15_late_slate_id,137739
 wk15_late_optimal_id,OPT-WK15-LATE-1
-wk15_late_optimal_pts,153.96
+wk15_late_optimal_pts,154.32
 wk15_late_optimal_salary,59600
 wk15_snf_slate_id,137811
-wk15_snf_pull_et,Fri Dec 11 9:02 AM ET
-wk15_snf_salary_source,VERIFIED LIVE FanDuel Showdown #137811 (fd-manager slate pull Fri Dec 11 9:02 AM ET; FD O/IR/D zeroed)
+wk15_snf_pull_et,Sun Dec 13 8:55 AM ET
+wk15_snf_salary_source,VERIFIED LIVE FanDuel Showdown #137811 (fd-manager slate pull Sun Dec 13 8:55 AM ET; FD O/IR/D zeroed)
 wk15_snf_featured_optimal_id,OPT-WK15-SNF-1
-wk15_snf_featured_optimal_pts,118.01
-wk15_snf_featured_optimal_salary,59900
-wk15_snf_zeroed_O,none
-wk15_mnf_salary_source,NOT POSTED (PIT@JAX not in the FanDuel lobby as of Fri Dec 11 9:02 AM ET; no MNF rows or lineup yet)
+wk15_snf_featured_optimal_pts,118.09
+wk15_snf_featured_optimal_salary,59800
+wk15_snf_zeroed_O,Skyy Moore (GB WR)
+wk15_mnf_salary_source,NOT POSTED (PIT@JAX not in the FanDuel lobby as of Sun Dec 13 11:35 AM ET; no MNF rows or lineup yet)
+wk15_fdmanager_early_reference,"fd-manager Early OPT-1 (lineups/137738x-opt.csv; reference only, not featured) 173.66 / $60,000: Jacoby Brissett + Zay Flowers + Carolina Panthers + Chuba Hubbard + Tetairoa McMillan + Tyler Warren + Chris Olave + Tony Pollard + Carnell Tate"
+wk15_early_pull_et,Sun Dec 13 11:36 AM ET
+wk15_late_pull_et,Sun Dec 13 8:56 AM ET
+wk15_prelock_newly_zeroed,"Newly zeroed vs the Fri 9:02 AM ET morning prep (Main board): Jahmyr Gibbs (DET RB O), D'Andre Swift (CHI RB O), Quinshon Judkins (CLE RB O), Case Keenum (CHI QB O), Taylen Green (CLE QB O), Athan Kaliakmanis (WAS QB O), Ollie Gordon II (MIA RB D), Rashod Bateman (BAL WR D), Kayshon Boutte (HOU WR O), Chris Godwin Jr. (TB WR O), Darren Waller (CAR TE O), Dallas Goedert (PHI TE O), Seth McGowan (IND RB O), Isaiah Bond (CLE WR O), CJ Donaldson (NO RB IR), Jared Wayne (MIA WR O), Tim Patrick (NYJ WR O), Luke McCaffrey (WAS WR IR), Beaux Collins (ATL WR O), Dillon Bell (CLE WR O), Brevin Jordan (HOU TE O), Josh Kelly (HOU WR O), Will Mallory (IND TE O), Charlie Jones (NYG WR O), Jelani Woods (NYJ TE O), Robert Henry Jr. (WAS RB O)"
+wk15_prelock_inactive_sources,"FD live lists NA/O/IR/D tags (Main Sun Dec 13 11:35 AM ET, Early Sun Dec 13 11:36 AM ET) + ESPN injury feed (timestamp 2026-12-13T16:45:35Z): Out->O, Doubtful->D, game-day 'inactive' report on a Questionable player->O. Tag changes vs fd-manager morning std boards: Jahmyr Gibbs (DET RB) Q->O [FD list tag (freshest pull)]; D'Andre Swift (CHI RB) Q->O [ESPN feed reported inactive (2026-12-13T16:13Z)]; Athan Kaliakmanis (WAS QB) -->O [ESPN feed Out (2026-12-13T16:35Z)]; Taylen Green (CLE QB) -->O [FD list tag (freshest pull)]; Case Keenum (CHI QB) -->O [ESPN feed Out (2026-12-13T16:34Z)]; Tank Dell (HOU WR) Q-> [FD list tag (freshest pull)]; Chris Godwin Jr. (TB WR) Q->O [ESPN feed Out (2026-12-13T16:36Z)]; Darren Waller (CAR TE) Q->O [ESPN feed Out (2026-12-13T16:40Z)]; Tank Bigsby (PHI RB) Q-> [FD list tag (freshest pull)]; Isaiah Bond (CLE WR) -->O [FD list tag (freshest pull)]; Tim Patrick (NYJ WR) -->O [FD list tag (freshest pull)]; Jelani Woods (NYJ TE) -->O [FD list tag (freshest pull)]; Josh Kelly (HOU WR) -->O [FD list tag (freshest pull)]; Robert Henry Jr. (WAS RB) -->O [ESPN feed Out (2026-12-13T16:35Z)]; Dillon Bell (CLE WR) -->O [FD list tag (freshest pull)]; Brevin Jordan (HOU TE) -->O [FD list tag (freshest pull)]"
+wk15_prelock_baseline_md5,137707L=6911b33851a70c9db373443acc1b0ac1; 137738L=49aeb471f9d47dbc5d6ea2b1e8e6d2a0 (baseline.py 2026-12-13; weights.json md5 df1941fd2c998632b8608fd4b634d17e)

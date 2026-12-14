@@ -1,5 +1,5 @@
 key,value
-title,"Week 15 Sunday Main Board (LIVE FD #137707) • Main/Early PRE-LOCKED 11:46 AM • LATE PRE-LOCKED Sun Dec 13, 2026 3:18 PM ET • MIN@NE GRADED • SUN 1PM GRADED • SUN 4PM GRADED • SNF BUF@GB PRE-LOCKED Sun Dec 13, 2026 7:12 PM ET • MNF not posted"
+title,"Week 15 Sunday Main Board (LIVE FD #137707) • Main/Early PRE-LOCKED 11:46 AM • LATE PRE-LOCKED Sun Dec 13, 2026 3:18 PM ET • MIN@NE GRADED • SUN 1PM GRADED • SUN 4PM GRADED • SNF GRADED • SNF BUF@GB PRE-LOCKED Sun Dec 13, 2026 7:12 PM ET • MNF not posted"
 active_week,15
 slate_id,WK15-SUN-MAIN-137707
 contest_name,"Week 15 Sunday Main Classic Board PRE-LOCK (Featured Optimal OPT-WK15-MAIN-1: 180.83 v9 pts • $60,000 • VERIFIED LIVE FD Classic #137707 salaries, Sun Dec 13 11:35 AM ET)"
@@ -7,8 +7,8 @@ lock_time,Sun Main 1:00 PM ET Dec 13 PRE-LOCKED (build 20261213-114636) • 4:05
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Sun Dec 13, 2026 8:21 PM ET (Build 20261213-202102 • Post-Sunday-Late (4:05/4:25 PM) grade: LAC 41-18 LV, LAR 12-27 SF, NYG 10-38 SEA; ESPN 401873118/120/121 via fdscore.py; 79 boxed / 78 no-box-line excluded; pregame rows copied exactly from lock 0b526a4 (build 20261213-151806); SNF BUF@GB pre-lock rows (build 20261213-191209), MNF rows, current_players, lineups, optimal_lineups, accuracy_* untouched; historic append only)"
-build_id,20261213-202102
+generated_at,"Mon Dec 14, 2026 12:42 AM ET (Build 20261214-004220 • Post-SNF grade: BUF 40-37 GB; ESPN 401873122 via fdscore.py; 28 boxed / 25 no-box-line excluded; pregame rows copied exactly from lock e2c0733 (build 20261213-191209); current_players, lineups, optimal_lineups, accuracy_* untouched; historic append only)"
+build_id,20261214-004220
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 15 Sunday 4PM GRADED (LAC@LV, LAR@SF, NYG@SEA final): LATE-1 111.74 actual vs 154.19 proj; MAIN-1 FINAL 196.62 vs 180.83 proj; Late MAE ours 4.159 vs FD proxy 4.443 (n=79) • SNF BUF@GB underway (pre-lock rows unchanged) • OPT-WK15-MAIN-1 still featured"
+headline_status,Week 15 SNF BUF@GB GRADED: BUF 40-37 GB. OPT-WK15-SNF-1 132.99 actual vs 126.27 proj (MVP DJ Moore); fd-manager ref 131.01; hindsight 147.89. SNF MAE ours 3.346 vs FD proxy 4.257 (n=28) • MNF PIT@JAX next • OPT-WK15-MAIN-1 still featured
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub upload
 wk10_our_mae,3.671
@@ -582,10 +582,10 @@ wk15_tnf_beat_fd_pct,57.7%
 wk15_tnf_n,26
 wk15_tnf_n_excluded,29
 wk15_tnf_no_box_line_policy,"29 TNF snapshot players with no ESPN box line excluded, NOT zeroed. Excluded: Eli Raridon (NE TE, ACTIVE); Gavin Bartholomew (MIN TE, ACTIVE); Kyle Williams (NE WR, ACTIVE); Max Bredeson (MIN RB, ACTIVE); Jeshaun Jones (MIN WR, ACTIVE); D'Wayne Eskridge (MIN WR, ACTIVE); Andrew DePaola (MIN TE, ACTIVE); Kyler Murray (MIN QB, ACTIVE); Behren Morton (NE QB, ACTIVE); Myles Price (MIN WR, O); Odell Beckham Jr. (MIN WR, ACTIVE); Dayton Wade (MIN WR, ACTIVE); Ryan Miller (NE TE, ACTIVE); A.J. Brown (NE WR, IR); Josh Oliver (MIN TE, IR); Myles Montgomery (NE RB, IR); Kyle Dixon (NE WR, ACTIVE); Carson Wentz (MIN QB, O); TreVeyon Henderson (NE RB, IR); Tanner Conner (NE TE, O); Max Brosmer (MIN QB, O); Demond Claiborne (MIN RB, IR); Chandler Brayboy (NE WR, ACTIVE); Terrell Jennings (NE RB, ACTIVE); Damon Bankston (MIN RB, ACTIVE); Julian Hill (NE TE, IR); Tanner Arkin (NE TE, ACTIVE); Devin Culp (MIN TE, ACTIVE); Drake Maye (NE QB, O)"
-wk15_todate_our_mae,4.252
-wk15_todate_fd_mae,4.592
-wk15_todate_beat_fd_pct,53.9%
-wk15_todate_n_graded,321
+wk15_todate_our_mae,4.179
+wk15_todate_fd_mae,4.565
+wk15_todate_beat_fd_pct,55.3%
+wk15_todate_n_graded,349
 wk15_featured_optimal_id,OPT-WK15-MAIN-1
 wk15_featured_optimal_pts,180.83
 wk15_featured_optimal_salary,60000
@@ -685,3 +685,20 @@ wk15_late_grade_n,79
 wk15_late_grade_n_excluded,78
 wk15_late_grade_game_wins_mae,2/3 games (our MAE < FD proxy MAE): LAC@LV 5.272 vs 4.531; LAR@SF 3.832 vs 4.267; NYG@SEA 3.403 vs 4.529
 wk15_late_grade_no_box_line_policy,"78 Sunday late snapshot players with no ESPN box line excluded, NOT zeroed. Excluded: Theo Wease Jr. (LAC WR, Q); Luke Farrell (SF TE, ACTIVE); Gregory Desrosiers (NYG RB, ACTIVE); Jalin Hyatt (NYG WR, ACTIVE); Chris Manhertz (NYG TE, ACTIVE); Irvin Charles (SEA WR, ACTIVE); Ben Mann (NYG TE, ACTIVE); Alec Ingold (LAC RB, IR); Alex Bachman (LAR WR, ACTIVE); Amar Johnson (LAC RB, ACTIVE); Ben Sims (SEA TE, ACTIVE); Brandin Cooks (SF WR, O); Braxton Berrios (NYG WR, IR); Brenen Thompson (LAC WR, IR); Brennan Presley (LAR WR, O); Brett Rypien (LV QB, ACTIVE); Calvin Austin III (NYG WR, IR); Carter Runyon (LV TE, O); Charlie Jones (NYG WR, O); Christian Kirk (SF WR, IR); DJ Uiagalelei (LAC QB, ACTIVE); Dalen Cambre (NYG WR, ACTIVE); Dan Villari (LAR TE, ACTIVE); Davante Adams (LAR WR, IR); Davis Allen (LAR TE, IR); De'Zhaun Stribling (SF WR, IR); Dean Connors (LAR RB, IR); Dont'e Thornton Jr. (LV WR, O); Dontae Fleming (NYG WR, ACTIVE); Drew Lock (SEA QB, IR); Elijah Arroyo (SEA TE, IR); Emmanuel Henderson Jr. (SEA WR, ACTIVE); George Holani (SEA RB, IR); Grant Finley (NYG RB, ACTIVE); Gunner Olszewski (NYG WR, IR); Ian Wheeler (LAC RB, ACTIVE); Jacob Cowing (SF WR, O); Jacob De Jesus (SEA WR, ACTIVE); Jadarian Price (SEA RB, IR); Jake Bobo (SEA WR, IR); Jake Browning (LAC QB, O); Jake Haener (NYG QB, ACTIVE); Jake Tonges (SF TE, IR); Jaleel McLaughlin (LAC RB, O); Jaxson Dart (NYG QB, IR); Jordan Waters (LAR RB, ACTIVE); Jordan Whittington (LAR WR, IR); Josiah Deguara (SF TE, ACTIVE); KhaDarel Hodge (SF WR, ACTIVE); Khalil Dinkins (SF TE, ACTIVE); Kimani Vidal (LAC RB, O); Kurtis Rourke (SF QB, O); Luke Grimm (LAC WR, ACTIVE); Mac Jones (SF QB, ACTIVE); Malik Benson (LV WR, O); Matthew Caldwell (LAR QB, IR); Montorie Foster Jr. (SEA WR, ACTIVE); Nick Mullens (SEA QB, O); Owen Wright (LV RB, ACTIVE); Patrick Gurd (LV TE, ACTIVE); Patrick Herbert (LAC TE, ACTIVE); Phil Mafah (NYG RB, ACTIVE); Puka Nacua (LAR WR, IR); Ricky Pearsall (SF WR, IR); Ricky White III (SEA WR, ACTIVE); Robbie Ouzts (SEA TE, IR); Roman Hemby (LV RB, ACTIVE); Sincere McCormick (SF RB, ACTIVE); Stetson Bennett IV (LAR QB, ACTIVE); Tejhaun Palmer (LAC WR, ACTIVE); Terrance Ferguson (LAR TE, IR); Theo Johnson (NYG TE, O); Tre' Harris (LAC WR, O); Trey Lance (LAC QB, IR); Ty Simpson (LAR QB, O); Tyler Scott (LAR WR, ACTIVE); Wesley Grimes (SF WR, ACTIVE); Will Pauling (SF WR, ACTIVE)"
+wk15_snf_grade_build_id,20261214-004220
+wk15_snf_grade_time_et,"Mon Dec 14, 2026 12:42 AM ET"
+wk15_snf_grade_final,BUF 40-37 GB (ESPN 401873122)
+wk15_snf_grade_actuals_source,ESPN box via fdscore.py (CALCULATED); official FanDuel points NOT reconciled (no signed-in FanDuel session on box); pregame rows from commit e2c0733
+wk15_snf_grade_snf_opt,OPT-WK15-SNF-1 proj 126.27 actual 132.99 ($59700): MVP DJ Moore 24.75 (16.5 x1.5); FLEX Matthew Golden 23.4; FLEX Josh Allen 36.14; FLEX James Cook III 25.2; FLEX Tucker Kraft 6.7; FLEX Khalil Shakir 16.8
+wk15_snf_grade_fdmanager_ref,"FDMGR-OPT-WK15-SNF-1 (reference, not featured) MVP Josh Allen proj 123.11 (board) actual 131.01 ($59800): MVP Josh Allen 54.21 (36.14 x1.5); FLEX James Cook III 25.2; FLEX Tucker Kraft 6.7; FLEX Matthew Golden 23.4; FLEX Christian Watson 13.8; FLEX Savion Williams 7.7"
+wk15_snf_grade_hindsight,147.89 on $60000: MVP Josh Allen 54.21; FLEX1 Jordan Love 29.28; FLEX2 Matthew Golden 23.4; FLEX3 Khalil Shakir 16.8; FLEX4 DJ Moore 16.5; FLEX5 Savion Williams 7.7
+wk15_snf_grade_our_mae,3.346
+wk15_snf_grade_fd_mae,4.257
+wk15_snf_grade_our_rmse,4.741
+wk15_snf_grade_fd_rmse,5.462
+wk15_snf_grade_our_rho,0.7513
+wk15_snf_grade_fd_rho,0.6919
+wk15_snf_grade_beat_fd_pct,71.4%
+wk15_snf_grade_n,28
+wk15_snf_grade_n_excluded,25
+wk15_snf_grade_no_box_line_policy,"25 SNF snapshot players with no ESPN box line excluded, NOT zeroed. Excluded: Kaleb Johnson (GB RB, ACTIVE); Jackson Hawes (BUF TE, ACTIVE); Matt Orzech (GB TE, ACTIVE); Brock Lampe (BUF RB, ACTIVE); Cam Miller (GB QB, ACTIVE); Clayton Tune (BUF QB, ACTIVE); Drake Dabney (GB TE, ACTIVE); Frank Gore Jr. (BUF RB, ACTIVE); Isaiah Neyor (GB WR, ACTIVE); Ja'Mori Maclin (BUF WR, ACTIVE); Jayden Reed (GB WR, IR); John Saunders Jr. (GB WR, ACTIVE); Josh Whyle (GB TE, IR); Joshua Palmer (BUF WR, IR); Kenny Fletcher Jr. (GB TE, ACTIVE); Kyle Allen (BUF QB, ACTIVE); MarShawn Lloyd (GB RB, O); Pierre Strong Jr. (GB RB, ACTIVE); Quincy Skinner Jr. (GB WR, ACTIVE); Skyler Bell (BUF WR, O); Skyy Moore (GB WR, O); Stephen Gosnell (BUF WR, ACTIVE); Thomas Yassmin (GB TE, IR); Trent Sherfield Sr. (BUF WR, ACTIVE); Tyrod Taylor (GB QB, ACTIVE)"

@@ -7,8 +7,8 @@ lock_time,"MNF PIT@JAX Mon Dec 14 8:15 PM ET (morning prep; TNF, Sunday, SNF gra
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Tue Dec 15, 2026 12:38 AM ET (Build 20261215-003806 • Post-MNF grade: JAX 27-9 PIT; ESPN 401873123 via fdscore.py; 24 boxed / 8 no-box-line excluded; LOCKED pregame = Monday morning prep (commit aa11174, build 20261214-090913); the post-inactives pre-lock was NEVER published, so no post-inactives snapshot exists and none was backfilled or invented; pregame rows copied string-exact from aa11174; current_players, optimal_lineups, accuracy_* untouched; lineups.csv +1 appended fd-manager reference row (row 1 unchanged); historic append only)"
-build_id,20261215-003806
+generated_at,"Tue Dec 15, 2026 07:03 AM ET (Build 20261215-070355 - Tuesday Week 15 weekly wrap + audit; Week 15 = official NFL Week 14, FINAL: 373 graded rows; ESPN box via fdscore.py CALCULATED actuals, official FanDuel points not reconciled; audit PASS; only meta.csv changed - historic_*, lineups, optimal_lineups, current_players, accuracy_* byte-identical to build 20261215-003806; Week 16 NOT seeded)"
+build_id,20261215-070355
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,7 +56,7 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,Week 15 MNF PIT@JAX GRADED: JAX 27-9 PIT. OPT-WK15-MNF-1 48.80 actual vs 76.45 proj (MVP Trevor Lawrence); fd-manager post-inactives ref 64.90; hindsight 82.45. MNF MAE ours 2.986 vs FD proxy 3.653 (n=24) • Week 15 complete: MAE ours 4.102 vs FD proxy 4.506 (n=373) • OPT-WK15-MNF-1 still row 1 / featured
+headline_status,"Week 15 (official NFL Week 14) FINAL - Tuesday wrap audited: n=373 ours MAE 4.102 vs FD proxy 4.506, RMSE 6.028 vs 6.318, rho 0.680 vs 0.606, beat FD proxy 55.5% (fdscore ESPN CALCULATED actuals) - OPT-WK15-MNF-1 still row 1 / featured"
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
 publish_status,LOCAL DRAFT staged; awaiting GitHub upload
 wk10_our_mae,3.671
@@ -728,3 +728,24 @@ wk15_mnf_grade_no_box_line_policy,"8 MNF snapshot players with no ESPN box line 
 wk15_full_our_mae,4.102
 wk15_full_fd_mae,4.506
 wk15_full_n_graded,373
+wk15_wrap_build_id,20261215-070355
+wk15_wrap_time_et,"Tue Dec 15, 2026 07:03 AM ET"
+wk15_wrap_status,FINAL - Week 15 (official NFL Week 14) complete; all 15 games graded
+wk15_wrap_actuals_source,"ESPN box scores via fdscore.py (CALCULATED fdscore ESPN actuals); official FanDuel points NOT reconciled (no signed-in FanDuel session on box); players with no box line excluded, not zeroed; fd_proj = FanDuel FPPG-based pregame proxy as locked, not a vendor forecast"
+wk15_wrap_n,373
+wk15_wrap_our_mae,4.102
+wk15_wrap_fd_mae,4.506
+wk15_wrap_our_rmse,6.028
+wk15_wrap_fd_rmse,6.318
+wk15_wrap_our_rho,0.6804
+wk15_wrap_fd_rho,0.6056
+wk15_wrap_beat_fd_pct,55.5%
+wk15_wrap_by_position,"QB n=34 MAE 8.459 vs 9.274, RMSE 10.474 vs 11.460, rho 0.358 vs 0.181, beat 55.9%; RB n=86 MAE 3.865 vs 4.581, RMSE 5.724 vs 6.209, rho 0.690 vs 0.628, beat 68.6%; WR n=133 MAE 3.876 vs 4.215, RMSE 5.668 vs 5.790, rho 0.640 vs 0.592, beat 52.6%; TE n=84 MAE 2.736 vs 3.029, RMSE 4.469 vs 4.345, rho 0.679 vs 0.467, beat 51.2%; K n=6 MAE 3.578 vs 3.452, RMSE 4.332 vs 4.143, rho -0.943 vs -0.829, beat 66.7%; DST n=30 MAE 4.782 vs 4.528, RMSE 5.603 vs 5.653, rho 0.119 vs 0.083, beat 40.0%"
+wk15_wrap_by_slate,TNF MIN@NE n=26 MAE 3.139 vs 3.132; Sun 1PM (9 games) n=216 MAE 4.420 vs 4.822; Sun Late (3 games) n=79 MAE 4.159 vs 4.443; SNF BUF@GB n=28 MAE 3.346 vs 4.257; MNF PIT@JAX n=24 MAE 2.986 vs 3.653
+wk15_wrap_best_slate,SNF BUF@GB (MAE edge +0.911: 3.346 vs 4.257)
+wk15_wrap_worst_slate,TNF MIN@NE (MAE edge -0.007: 3.139 vs 3.132)
+wk15_wrap_audit,PASS
+wk15_wrap_audit_scope,"373 rows: completeness, duplicates, all 15 NFL games graded, pregame vs lock-commit string-exact (373 rows), actuals re-derived from ESPN box via fdscore, derived columns, full-week/slate/position recompute vs stored rows, historic_* append-only byte-prefix chain"
+wk15_wrap_historic_note,"No new historic rows: the 'Week 15 complete' running total row was already appended at MNF grade build 20261215-003806; historic_position_summary is per-slate rows only (no full-week position rows by schema). historic_*, lineups, optimal_lineups, current_players, accuracy_*, weights untouched"
+wk15_wrap_accuracy_files_note,"accuracy_* (FanDuel FPPG head-to-head, built by fd-system build_accuracy.py) were last built 2026-12-01 and still end at NFL week 12 / Board Week 13; not regenerated by this wrap (separate pipeline, whole-file rebuild)"
+wk15_wrap_week16,NOT seeded - left to Thursday 9 AM prep

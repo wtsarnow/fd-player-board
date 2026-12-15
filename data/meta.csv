@@ -1,5 +1,5 @@
 key,value
-title,Week 15 Monday Night Football Board (PIT@JAX Mon Dec 14 8:15 PM ET) • FanDuel Showdown salaries • TNF/Sunday/SNF graded
+title,Week 15 Monday Night Football Board (PIT@JAX Mon Dec 14 8:15 PM ET) • FanDuel Showdown salaries • TNF/Sunday/SNF/MNF graded
 active_week,15
 slate_id,WK15-MNF-PIT-JAX
 contest_name,"Week 15 MNF PIT@JAX Showdown Board (Featured Optimal OPT-WK15-MNF-1: 76.45 v9 pts • $59,500 • MVP Trevor Lawrence • FanDuel Showdown salaries)"
@@ -7,8 +7,8 @@ lock_time,"MNF PIT@JAX Mon Dec 14 8:15 PM ET (morning prep; TNF, Sunday, SNF gra
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Mon Dec 14, 2026 9:09 AM ET (Build 20261214-090913 • Mon MNF morning prep: official nflverse week-14 injuries (refreshed 9:07 AM ET) + roster RES->IR; lines total 37.5 / JAX -6.0 (implied JAX 21.75 / PIT 15.75); deterministic baseline + PuLP Showdown ILP; FanDuel Showdown salaries for 32 PIT/JAX players (FanDuel Research 'PIT @ JAC' slate + FD-salary mirrors dfsdegen/dfs.studio for 5 players; pulled Mon Dec 14 9:07 AM ET; players with no published FD salary excluded, none invented); official O/IR/D -> 0 (Parker Washington (O); IR: Ben Skowronek); Q left ACTIVE: Bhayshul Tuten (Q), Rico Dowdle (Q); historic/accuracy rows byte-preserved; non-MNF rows unchanged; morning prep, not a pre-lock)"
-build_id,20261214-090913
+generated_at,"Tue Dec 15, 2026 12:38 AM ET (Build 20261215-003806 • Post-MNF grade: JAX 27-9 PIT; ESPN 401873123 via fdscore.py; 24 boxed / 8 no-box-line excluded; LOCKED pregame = Monday morning prep (commit aa11174, build 20261214-090913); the post-inactives pre-lock was NEVER published, so no post-inactives snapshot exists and none was backfilled or invented; pregame rows copied string-exact from aa11174; current_players, optimal_lineups, accuracy_* untouched; lineups.csv +1 appended fd-manager reference row (row 1 unchanged); historic append only)"
+build_id,20261215-003806
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -56,9 +56,9 @@ actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 15 MNF PIT@JAX morning prep; OPT-WK15-MNF-1 76.45 pts $59,500 MVP Trevor Lawrence; not a pre-lock"
+headline_status,Week 15 MNF PIT@JAX GRADED: JAX 27-9 PIT. OPT-WK15-MNF-1 48.80 actual vs 76.45 proj (MVP Trevor Lawrence); fd-manager post-inactives ref 64.90; hindsight 82.45. MNF MAE ours 2.986 vs FD proxy 3.653 (n=24) • Week 15 complete: MAE ours 4.102 vs FD proxy 4.506 (n=373) • OPT-WK15-MNF-1 still row 1 / featured
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
-publish_status,LOCAL DRAFT pending GitHub data/*.csv publish
+publish_status,LOCAL DRAFT staged; awaiting GitHub upload
 wk10_our_mae,3.671
 wk10_historical_synthetic_proxy_mae,4.01
 afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401873046/049/047/048). SNF TB@CHI FINAL CHI 27-24 (ESPN 401873050). MNF BUF@MIN FINAL BUF 23-6 (ESPN 401873051) graded this run.
@@ -582,10 +582,10 @@ wk15_tnf_beat_fd_pct,57.7%
 wk15_tnf_n,26
 wk15_tnf_n_excluded,29
 wk15_tnf_no_box_line_policy,"29 TNF snapshot players with no ESPN box line excluded, NOT zeroed. Excluded: Eli Raridon (NE TE, ACTIVE); Gavin Bartholomew (MIN TE, ACTIVE); Kyle Williams (NE WR, ACTIVE); Max Bredeson (MIN RB, ACTIVE); Jeshaun Jones (MIN WR, ACTIVE); D'Wayne Eskridge (MIN WR, ACTIVE); Andrew DePaola (MIN TE, ACTIVE); Kyler Murray (MIN QB, ACTIVE); Behren Morton (NE QB, ACTIVE); Myles Price (MIN WR, O); Odell Beckham Jr. (MIN WR, ACTIVE); Dayton Wade (MIN WR, ACTIVE); Ryan Miller (NE TE, ACTIVE); A.J. Brown (NE WR, IR); Josh Oliver (MIN TE, IR); Myles Montgomery (NE RB, IR); Kyle Dixon (NE WR, ACTIVE); Carson Wentz (MIN QB, O); TreVeyon Henderson (NE RB, IR); Tanner Conner (NE TE, O); Max Brosmer (MIN QB, O); Demond Claiborne (MIN RB, IR); Chandler Brayboy (NE WR, ACTIVE); Terrell Jennings (NE RB, ACTIVE); Damon Bankston (MIN RB, ACTIVE); Julian Hill (NE TE, IR); Tanner Arkin (NE TE, ACTIVE); Devin Culp (MIN TE, ACTIVE); Drake Maye (NE QB, O)"
-wk15_todate_our_mae,4.179
-wk15_todate_fd_mae,4.565
-wk15_todate_beat_fd_pct,55.3%
-wk15_todate_n_graded,349
+wk15_todate_our_mae,4.102
+wk15_todate_fd_mae,4.506
+wk15_todate_beat_fd_pct,55.5%
+wk15_todate_n_graded,373
 wk15_featured_optimal_id,OPT-WK15-MAIN-1
 wk15_featured_optimal_pts,180.83
 wk15_featured_optimal_salary,60000
@@ -706,3 +706,25 @@ wk15_mnf_featured_optimal_id,OPT-WK15-MNF-1
 wk15_mnf_featured_optimal_pts,76.45
 wk15_mnf_featured_optimal_salary,59500
 wk15_mnf,PIT@JAX Mon Dec 14 8:15 PM ET
+wk15_mnf_grade_build_id,20261215-003806
+wk15_mnf_grade_time_et,"Tue Dec 15, 2026 12:38 AM ET"
+wk15_mnf_grade_final,JAX 27-9 PIT (ESPN 401873123)
+wk15_mnf_grade_locked_pregame,"LOCKED pregame = Monday morning prep (commit aa11174, build 20261214-090913); the post-inactives pre-lock was NEVER published, so no post-inactives snapshot exists and none was backfilled or invented; our_proj/fd_proj/base_proj copied string-exact from git show aa11174:data/current_players.csv (identical to current PIT@JAX rows)"
+wk15_mnf_grade_actuals_source,ESPN box via fdscore.py (CALCULATED); official FanDuel points NOT reconciled (no signed-in FanDuel session on box); pregame rows from commit aa11174 (build 20261214-090913)
+wk15_mnf_grade_mnf_opt,OPT-WK15-MNF-1 proj 76.45 actual 48.80 ($59500): MVP Trevor Lawrence 12.3 (8.2 x1.5); FLEX Jaylen Warren 7.9; FLEX Bhayshul Tuten 13.9; FLEX DK Metcalf 10.6; FLEX Germie Bernard 4.1; FLEX Brenton Strange 0
+wk15_mnf_grade_mnf_opt2,OPT-WK15-MNF-2 proj 76.01 actual 50.20 ($59700): MVP Trevor Lawrence 12.3 (8.2 x1.5); FLEX Jaylen Warren 7.9; FLEX Bhayshul Tuten 13.9; FLEX Cam Little 9.0; FLEX Germie Bernard 4.1; FLEX Rico Dowdle 3.0
+wk15_mnf_grade_fdmanager_ref,"fd-manager post-inactives OPT-1 (reference, NOT featured; reported by fd-manager as the lineup entered, entry 3784684010; from /workspace/fd-system/lineups/137960-mnf-postinact-top3.csv) MVP Trevor Lawrence: MVP Trevor Lawrence 12.3 (8.2 x1.5); FLEX J.K. Dobbins 10.7; FLEX Jakobi Meyers 19.3; FLEX Jaylen Warren 7.9; FLEX DK Metcalf 10.6; FLEX Germie Bernard 4.1 = 64.90 actual vs 88.48 fd-manager listed proj ($58500); J.K. Dobbins not on the locked morning-prep board (no published FD salary at the 9:07 AM ET pull)"
+wk15_mnf_grade_hindsight,"82.45 on $56500 (locked board pool, boxed players): MVP Jakobi Meyers 28.95; FLEX1 Bhayshul Tuten 13.9; FLEX2 Chris Boswell 11.0; FLEX3 DK Metcalf 10.6; FLEX4 Cam Little 9.0; FLEX5 Jacksonville Jaguars 9.0"
+wk15_mnf_grade_our_mae,2.986
+wk15_mnf_grade_fd_mae,3.653
+wk15_mnf_grade_our_rmse,4.001
+wk15_mnf_grade_fd_rmse,4.695
+wk15_mnf_grade_our_rho,0.7653
+wk15_mnf_grade_fd_rho,0.7339
+wk15_mnf_grade_beat_fd_pct,58.3%
+wk15_mnf_grade_n,24
+wk15_mnf_grade_n_excluded,8
+wk15_mnf_grade_no_box_line_policy,"8 MNF snapshot players with no ESPN box line excluded, NOT zeroed. Excluded: Chris Rodriguez Jr. (JAX RB, ACTIVE); Robert Tonyan (PIT TE, ACTIVE); Travis Homer (PIT RB, ACTIVE); Quintin Morris (JAX TE, ACTIVE); Quinn Ewers (JAX QB, ACTIVE); Will Howard (PIT QB, ACTIVE); Parker Washington (JAX WR, O); Ben Skowronek (PIT WR, IR)"
+wk15_full_our_mae,4.102
+wk15_full_fd_mae,4.506
+wk15_full_n_graded,373

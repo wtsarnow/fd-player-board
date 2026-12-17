@@ -1,14 +1,14 @@
 key,value
-title,Week 15 Monday Night Football Board (PIT@JAX Mon Dec 14 8:15 PM ET) • FanDuel Showdown salaries • TNF/Sunday/SNF/MNF graded
-active_week,15
-slate_id,WK15-MNF-PIT-JAX
-contest_name,"Week 15 MNF PIT@JAX Showdown Board (Featured Optimal OPT-WK15-MNF-1: 76.45 v9 pts • $59,500 • MVP Trevor Lawrence • FanDuel Showdown salaries)"
-lock_time,"MNF PIT@JAX Mon Dec 14 8:15 PM ET (morning prep; TNF, Sunday, SNF graded)"
+title,Week 16 Thursday Night Football Board (SF@LAC Thu Dec 17 8:15 PM ET; official NFL Week 15) • FanDuel Showdown #137993 salaries
+active_week,16
+slate_id,WK16-TNF-SF-LAC
+contest_name,"Week 16 TNF SF@LAC Showdown #137993 Board (Featured Optimal OPT-WK16-TNF-1: 114.32 v9 pts • $60,000 • MVP Brock Purdy • FanDuel Showdown salaries)"
+lock_time,TNF SF@LAC Thu Dec 17 8:15 PM ET (morning prep; FanDuel Showdown #137993 salaries)
 salary_cap,60000
 roster_slots,9
 active_version,v9 LOCKED (15 SIGNALS + TEAM-OWNED STADIUM/WX + STRATEGY EXCHANGE)
-generated_at,"Tue Dec 15, 2026 07:03 AM ET (Build 20261215-070355 - Tuesday Week 15 weekly wrap + audit; Week 15 = official NFL Week 14, FINAL: 373 graded rows; ESPN box via fdscore.py CALCULATED actuals, official FanDuel points not reconciled; audit PASS; only meta.csv changed - historic_*, lineups, optimal_lineups, current_players, accuracy_* byte-identical to build 20261215-003806; Week 16 NOT seeded)"
-build_id,20261215-070355
+generated_at,"Thu Dec 17, 2026 9:08 AM ET (Build 20261217-090827 • Thu board-Week-16 TNF SF@LAC morning prep (official NFL Week 15): official nflverse week-15 injuries (refreshed 9:06 AM ET) + roster RES->IR; lines total 50.5 / SF -10.5 (implied SF 30.5 / LAC 20.0); deterministic baseline + strategy-exchange wk15 packets + PuLP Showdown ILP; FanDuel Showdown #137993 salaries; board Week 15 rows preserved in historic_*.csv)"
+build_id,20261217-090827
 updater_bot,@fd-board-updater
 updater_bot_id,7f63a5f1-23e8-4a34-b1c8-fd8b0a4d2026
 middleman_bot,@fd-strategy-exchange
@@ -50,26 +50,26 @@ wk10_player_count,770
 wk10_game_count,15
 pregame_snapshot_build,20261213-191209
 pregame_snapshot_provenance,"Sun Dec 13 SNF lock build 20261213-191209: BUF@GB Showdown our_proj/fd_proj locked before the 8:20 PM ET kickoff (official inactives zeroed); late games locked at 20261213-151806, 1:00 PM games at 20261213-114636 (those rows byte-identical in this build apart from rank); TNF MIN@NE snapshot 20261210-190048 unchanged."
-model_limitations,"MNF PIT@JAX morning prep: FanDuel Showdown salaries from FD Research + FD-salary mirrors (no official Showdown players-list export on disk); official nflverse week-14 injury reports; inactives (~6:45 PM ET) NOT yet applied. O: Parker Washington (O). IR: Ben Skowronek. Q left ACTIVE: Bhayshul Tuten (Q), Rico Dowdle (Q). fd_proj is a synthetic proxy, NOT a FanDuel vendor forecast."
+model_limitations,"TNF SF@LAC uses FanDuel Showdown #137993 salaries (public FD Research slate + dfsdegen FD Showdown mirror; no official Showdown players-list export on disk) and a this-morning baseline with official nflverse week-15 injury reports plus roster RES->IR. O: Kimani Vidal (O). IR: Alec Ingold, Brenen Thompson, Christian Kirk, De'Zhaun Stribling, Jake Tonges, Ricky Pearsall, Trey Lance. Q left ACTIVE: Deebo Samuel (Q), Mike Evans (Q), Tre' Harris (Q). QB starter gate from nflverse depth charts. fd_proj is a synthetic proxy, NOT a FanDuel vendor forecast. Morning snapshot; not a pre-lock; inactives (~6:45 PM ET) NOT yet applied."
 fd_projection_column_provenance,"All fd_proj/fd_proj_pregame and fd_* comparison fields mean historical FPPG or synthetic fallback PROXY, NOT a FanDuel vendor forecast. No claim of beating FanDuel predictions."
 actuals_source,"ESPN final summary box scores 401873053 (NE@DET), 401873054 (BUF@NYJ), 401873055 (CAR@NO), 401873056 (HOU@CLE), 401873057 (JAX@TEN), 401873058 (KC@ATL), 401873059 (MIA@IND), 401873060 (MIN@GB) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873061 (LAR@ARI), 401873062 (SEA@LV), 401873063 (SF@DAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873064 (PIT@CIN) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873065 (LAC@BAL) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873066 (IND@HOU) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873067/068/070/071/072/073/076 (Sunday 1pm) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summaries 401873069/074/075 (Sunday late) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873077 (MIN@SF) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873078 (CIN@WAS) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results; plus ESPN final summary 401873079 (GB@LAR) + fdscore.py; CALCULATED actuals NOT reconciled against official FanDuel results"
 actuals_verification_status,PROVISIONAL ESPN-derived calculated grading; FanDuel reconciliation outstanding; scoring-rule verification outstanding
 no_box_line_policy,"26 Week 12 TNF snapshot players with no ESPN box line excluded from actuals/metrics; NOT assigned zero or presumed inactive. Excluded: Dare Ogunbowale (RB HOU), Cade Stover (TE HOU), Nick Westbrook-Ikhine (WR IND), Pharaoh Brown (TE IND), Lewis Bond (WR HOU), Joshua Pitsenberger (RB HOU), Mecole Hardman Jr. (WR IND), Davon Booth (RB IND), Charlie Heck (TE IND), Bryce Oliver (WR HOU), Josh Kelly (WR HOU), Woody Marks (RB HOU), Davis Mills (QB HOU), Alec Pierce (WR IND), Marvin Harrison Jr. (WR HOU), Graham Mertz (QB HOU), British Brooks (RB HOU), Brevin Jordan (TE HOU), Jaylin Noel (WR HOU), Jayden Higgins (WR HOU), Riley Leonard (QB IND), Carson Towt (TE IND), Will Mallory (TE IND), Mo Alie-Cox (TE IND), Bernhard Raimann (TE IND), D.J. Montgomery (WR IND). Existing Week 10/11 exclusion lists and TNF legacy zero policy retained untouched."
 wk10_summary_scope,"TNF legacy rows (incl. legacy zero policy) + London/early/afternoon/SNF/MNF matched box lines only; unresolved excluded; heterogeneous zero policies/selection bias. Week 10 now complete. Non-W10/ALL summaries unchanged, not recomputed."
-headline_status,"Week 15 (official NFL Week 14) FINAL - Tuesday wrap audited: n=373 ours MAE 4.102 vs FD proxy 4.506, RMSE 6.028 vs 6.318, rho 0.680 vs 0.606, beat FD proxy 55.5% (fdscore ESPN CALCULATED actuals) - OPT-WK15-MNF-1 still row 1 / featured"
+headline_status,Week 16 TNF SF@LAC morning prep; FanDuel Showdown #137993 salaries
 london_provenance,"CIN@ATL standalone 9:30 AM ET, not #136184; Friday early-issued forecast, estimated Classic salaries; preserved from early draft"
-publish_status,LOCAL DRAFT staged; awaiting GitHub upload
+publish_status,LOCAL DRAFT pending GitHub data/*.csv publish
 wk10_our_mae,3.671
 wk10_historical_synthetic_proxy_mae,4.01
 afternoon_finals,HOU@LAC 44-22; GB@NE 45-27; LV@SF 17-38; ARI@SEA 3-17 (ESPN 401873046/049/047/048). SNF TB@CHI FINAL CHI 27-24 (ESPN 401873050). MNF BUF@MIN FINAL BUF 23-6 (ESPN 401873051) graded this run.
 early_draft_preserved,Unpublished early draft build 20261108-170406 and afternoon draft build 20261108-200626 historic bytes preserved as prefix; SNF append-only
 snf_final,"TB@CHI FINAL CHI 27, TB 24 (ESPN 401873050); graded with Friday Classic-price forecasts only; provisional 136321-review baseline/mock NOT used"
 snf_stale_seed_lineup_note,"Friday OPT-WK10-SNF-1 seed (Classic salaries, NOT live Showdown) MVP Caleb Williams + Swift/Irving/Burden III/Mayfield/Odunze scored 95.66 Showdown pts (MVP 1.5x). STALE Friday Classic-price seed — NOT a valid pre-lock."
-salary_source,"FanDuel Showdown salaries for 32 PIT/JAX players (FanDuel Research 'PIT @ JAC' slate + FD-salary mirrors dfsdegen/dfs.studio for 5 players; pulled Mon Dec 14 9:07 AM ET; players with no published FD salary excluded, none invented)"
-player_count,761
-featured_optimal_id,OPT-WK15-MNF-1
-featured_optimal_pts,76.45
-featured_optimal_salary,59500
+salary_source,"FanDuel Showdown #137993 salaries for 54 SF/LAC players (31 from public FanDuel Research 'SF @ LAC' slate + 23 from public dfsdegen FD Showdown mirror, player ids 137993-*; pulled Thu Dec 17 ~9:06 AM ET; 31/31 overlapping salaries agree; no official FanDuel players-list export on disk)"
+player_count,54
+featured_optimal_id,OPT-WK16-TNF-1
+featured_optimal_pts,114.32
+featured_optimal_salary,60000
 mnf_final,"BUF@MIN FINAL BUF 23, MIN 6 (ESPN 401873051); graded from PRE-LOCK live Showdown #136436 snapshot 20261109-175813; CALCULATED ESPN-box actuals"
 mnf_featured_seed_lineup_note,"OPT-WK10-MNF-1 (LIVE Showdown #136436, proj 101.56, $59,800) MVP Josh Allen + Cook/DJ Moore/Addison/Hockenson/K. Coleman scored 57.89 Showdown pts (MVP 1.5x). Calculated actuals, not official FanDuel results."
 mnf_hindsight_optimal_note,"Hindsight Showdown optimal (box-matched only, MVP 1.5x salary/points, $60,000 cap) scored 89.41 on $51900: MVP James Cook III + Buffalo Bills, Josh Allen, Tyler Bass, Will Reichard, Keleki Latu."
@@ -749,3 +749,7 @@ wk15_wrap_audit_scope,"373 rows: completeness, duplicates, all 15 NFL games grad
 wk15_wrap_historic_note,"No new historic rows: the 'Week 15 complete' running total row was already appended at MNF grade build 20261215-003806; historic_position_summary is per-slate rows only (no full-week position rows by schema). historic_*, lineups, optimal_lineups, current_players, accuracy_*, weights untouched"
 wk15_wrap_accuracy_files_note,"accuracy_* (FanDuel FPPG head-to-head, built by fd-system build_accuracy.py) were last built 2026-12-01 and still end at NFL week 12 / Board Week 13; not regenerated by this wrap (separate pipeline, whole-file rebuild)"
 wk15_wrap_week16,NOT seeded - left to Thursday 9 AM prep
+wk16_tnf_salary_source,"FanDuel Showdown #137993 salaries for 54 SF/LAC players (31 from public FanDuel Research 'SF @ LAC' slate + 23 from public dfsdegen FD Showdown mirror, player ids 137993-*; pulled Thu Dec 17 ~9:06 AM ET; 31/31 overlapping salaries agree; no official FanDuel players-list export on disk)"
+wk16_tnf_featured_optimal_id,OPT-WK16-TNF-1
+wk16_tnf_featured_optimal_pts,114.32
+wk16_tnf_featured_optimal_salary,60000
